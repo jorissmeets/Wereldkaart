@@ -1,11 +1,668 @@
 {
-"generated": "2026-11-26",
+"generated": "2026-12-02",
 "source": "https://farmanco.knmp.nl/",
-"total_scraped": 265,
-"count": 265,
-"on_eml": 201,
-"overig": 64,
+"total_scraped": 261,
+"count": 261,
+"on_eml": 196,
+"overig": 65,
 "items": [
+{
+"stof": "Lidocaine/Tetracaine",
+"omschrijving": "Lidocaine/tetracaine pleister 70/70mg",
+"vorm": "pleister",
+"preferent": false,
+"datum": "2026-12-02",
+"eml": "oranje",
+"atc": "C05AD01"
+},
+{
+"stof": "Fenylefrine",
+"omschrijving": "Fenylefrine oogdr  50mg/ml minim 0,4ml z benzalk",
+"vorm": "oogdruppels",
+"preferent": false,
+"datum": "2026-12-02",
+"eml": "rood",
+"atc": "S01FB01"
+},
+{
+"stof": "Candesartan",
+"omschrijving": "Candesartan tablet  8mg, candesartan tablet 16mg, candesartan tablet 32mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "C09CA06"
+},
+{
+"stof": "Amikacine",
+"omschrijving": "Amikacine injvlst 250mg/ml fl 2ml",
+"vorm": "injectievloeistof",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "rood",
+"atc": "J01GB06"
+},
+{
+"stof": "Clobazam",
+"omschrijving": "Clobazam tablet 20mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "",
+"atc": "N05BA09"
+},
+{
+"stof": "Zolmitriptan",
+"omschrijving": "Zolmitriptan orodisp tablet 2,5mg, zolmitriptan tablet omhuld 2,5mg",
+"vorm": "orodispergeerbare tablet, omhulde tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "N02CC03"
+},
+{
+"stof": "Rosuvastatine",
+"omschrijving": "Rosuvastatine tablet  5mg, rosuvastatine tablet 10mg, rosuvastatine tablet 20mg, rosuvastatine tablet 40mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "C10AA07"
+},
+{
+"stof": "Fulvestrant",
+"omschrijving": "Fulvestrant injvlst wwsp 250mg=5ml (50mg/ml)",
+"vorm": "injectievloeistof",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "L02BA03"
+},
+{
+"stof": "Itraconazol",
+"omschrijving": "Itraconazol capsule 100mg",
+"vorm": "capsule",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "J02AC02"
+},
+{
+"stof": "Amlodipine/Valsartan",
+"omschrijving": "Amlodipine/valsartan tablet  5/ 80mg, amlodipine/valsartan tablet  5/160mg, amlodipine/valsartan tablet 10/160mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "C08CA01"
+},
+{
+"stof": "Olanzapine",
+"omschrijving": "Olanzapine orodisp tablet 10mg, olanzapine orodisp tablet 15mg, olanzapine orodisp tablet 20mg, olanzapine orodisp tablet 5mg, olanzapine tablet  2,5mg, olanzapine tablet  5mg, olanzapine tablet 10mg, olanzapine tablet 15mg, olanzapine tablet 20mg",
+"vorm": "orodispergeerbare tablet, tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "N05AH03"
+},
+{
+"stof": "Eplerenon",
+"omschrijving": "Eplerenon tablet 25mg, eplerenon tablet 50mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "C03DA04"
+},
+{
+"stof": "Rivastigmine",
+"omschrijving": "Rivastigmine pleister 13,3mg/24 uur",
+"vorm": "pleister voor transdermaal gebruik",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "N06DA03"
+},
+{
+"stof": "Isotretinoine",
+"omschrijving": "Isotretinoine capsule zacht 10mg, isotretinoine capsule zacht 20mg",
+"vorm": "capsule, zacht, capsule, zacht",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "D10BA01"
+},
+{
+"stof": "Valproinezuur",
+"omschrijving": "Valproinezuur tablet mga 300mg (zuur+na-zout), valproinezuur tablet mga 500mg (zuur+na-zout)",
+"vorm": "granulaat met gereguleerde afgifte, tablet met gereguleerde afgifte, maagsapresistente tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "rood",
+"atc": "N03AG01"
+},
+{
+"stof": "Mebendazol",
+"omschrijving": "Mebendazol tablet 100mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "P02CA01"
+},
+{
+"stof": "Miconazol",
+"omschrijving": "Miconazol creme 20mg/g, miconazol opl cutaan 20mg/ml",
+"vorm": "oplossing voor cutaan gebruik, creme",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "A01AB09"
+},
+{
+"stof": "Finasteride",
+"omschrijving": "Finasteride tablet 1mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "G04CB01"
+},
+{
+"stof": "Fexofenadine",
+"omschrijving": "Fexofenadine tablet omhuld 120mg, fexofenadine tablet omhuld 180mg",
+"vorm": "omhulde tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "",
+"atc": "R06AX26"
+},
+{
+"stof": "Acetylsalicylzuur",
+"omschrijving": "Acetylsalicylzuur dispertablet 80mg",
+"vorm": "dispergeerbare tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "rood",
+"atc": "N02BA01"
+},
+{
+"stof": "Morfine",
+"omschrijving": "Morfine tablet mga  10mg (sulfaat), morfine tablet mga  15mg (sulfaat), morfine tablet mga  30mg (sulfaat)",
+"vorm": "tablet met gereguleerde afgifte, tablet",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "rood",
+"atc": "N02AA01"
+},
+{
+"stof": "Atomoxetine",
+"omschrijving": "Atomoxetine capsule  10mg, atomoxetine capsule  18mg, atomoxetine capsule  40mg ,atomoxetine capsule 10 mg",
+"vorm": "capsule",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "",
+"atc": "N06BA09"
+},
+{
+"stof": "Gabapentine",
+"omschrijving": "Gabapentine capsule 100mg, gabapentine capsule 300mg, gabapentine capsule 400mg, gabapentine tablet 600mg",
+"vorm": "tablet, capsule",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "N02BF01"
+},
+{
+"stof": "Atorvastatine",
+"omschrijving": "Atorvastatine tablet 10mg, atorvastatine tablet 20mg, atorvastatine tablet 40mg, atorvastatine tablet 80mg",
+"vorm": "kauwtablet, tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "C10AA05"
+},
+{
+"stof": "Bisacodyl",
+"omschrijving": "Bisacodyl tablet msr 5mg",
+"vorm": "maagsapresistente tablet",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "A06AB02"
+},
+{
+"stof": "Tamsulosine",
+"omschrijving": "Tamsulosine tablet mga 0,4mg",
+"vorm": "capsule met gereguleerde afgifte, tablet met gereguleerde afgifte",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "G04CA02"
+},
+{
+"stof": "Quetiapine",
+"omschrijving": "Quetiapine tablet fo 100mg, quetiapine tablet fo 200mg, quetiapine tablet mga  50mg, quetiapine tablet mga 150mg, quetiapine tablet mga 200mg, quetiapine tablet mga 300mg, quetiapine tablet mga 400mg",
+"vorm": "tablet met gereguleerde afgifte, filmomhulde tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "N05AH04"
+},
+{
+"stof": "Naratriptan",
+"omschrijving": "Naratriptan tablet omhuld 2,5mg",
+"vorm": "omhulde tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "",
+"atc": "N02CC02"
+},
+{
+"stof": "Denosumab",
+"omschrijving": "Denosumab injvlst wwsp 60mg=1ml (60mg/ml)",
+"vorm": "injectievloeistof",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "",
+"atc": "M05BX04"
+},
+{
+"stof": "Irbesartan",
+"omschrijving": "Irbesartan tablet  75mg, irbesartan tablet 150mg, irbesartan tablet 300mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "C09CA04"
+},
+{
+"stof": "Nifedipine",
+"omschrijving": "Nifedipine tablet mga 30mg, nifedipine tablet mga 60mg",
+"vorm": "tablet met gereguleerde afgifte",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "geel",
+"atc": "C08CA05"
+},
+{
+"stof": "Lacosamide",
+"omschrijving": "Lacosamide tablet  50mg, lacosamide tablet 100mg, lacosamide tablet 150mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "",
+"atc": "N03AX18"
+},
+{
+"stof": "Pregabaline",
+"omschrijving": "Pregabaline capsule  25mg, pregabaline capsule  75mg, pregabaline capsule 150mg, pregabaline capsule 300mg",
+"vorm": "capsule",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "N02BF02"
+},
+{
+"stof": "Fentanyl",
+"omschrijving": "Fentanyl pleister 100 ug/uur, fentanyl pleister 12 ug/uur, fentanyl pleister 25 ug/uur, fentanyl pleister 50 ug/uur, fentanyl pleister 75 ug/uur",
+"vorm": "pleister voor transdermaal gebruik",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "rood",
+"atc": "N01AH01"
+},
+{
+"stof": "Esomeprazol",
+"omschrijving": "Esomeprazol capsule msr 20mg, esomeprazol capsule msr 40mg, esomeprazol tablet msr 20mg, esomeprazol tablet msr 40mg",
+"vorm": "maagsapresistente tablet, maagsapresistente capsule",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "A02BC05"
+},
+{
+"stof": "Ebastine",
+"omschrijving": "Ebastine orodisp tablet 10mg",
+"vorm": "orodispergeerbare tablet",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "",
+"atc": "R06AX22"
+},
+{
+"stof": "Deferasirox",
+"omschrijving": "Deferasirox tablet  90mg, deferasirox tablet 180mg, deferasirox tablet 360mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "",
+"atc": "V03AC03"
+},
+{
+"stof": "Amoxicilline/Clavulaanzuur",
+"omschrijving": "Amoxicilline/clavulaanzuur infpdr 2000/200mg fl, amoxicilline/clavulaanzuur injpdr 1000/100mg fl, amoxicilline/clavulaanzuur injpdr 1000/200mg fl",
+"vorm": "poeder voor injectievloeistof, poeder voor oplossing voor infusie",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "rood",
+"atc": "J01CR02"
+},
+{
+"stof": "Mycofenolzuur",
+"omschrijving": "Mycofenolaat mofetil capsule 250mg, mycofenolaat mofetil tablet 500mg",
+"vorm": "suspensie voor oraal gebruik, tablet, capsule",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "L04AA06"
+},
+{
+"stof": "Levothyroxine",
+"omschrijving": "Levothyroxine tablet  50ug (natrium)",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-12-01",
+"eml": "rood",
+"atc": "H03AA01"
+},
+{
+"stof": "Foliumzuur",
+"omschrijving": "Foliumzuur tablet 5mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-12-01",
+"eml": "oranje",
+"atc": "B03BB01"
+},
+{
+"stof": "Carbidopa/Levodopa",
+"omschrijving": "Levodopa/carbidopa tablet   50/12,5mg, levodopa/carbidopa tablet  100/10mg, levodopa/carbidopa tablet  100/25mg, levodopa/carbidopa tablet  250/25mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-11-30",
+"eml": "oranje",
+"atc": "N04BA02"
+},
+{
+"stof": "Octreotide",
+"omschrijving": "Octreotide injvlst 200ug/ml fl 5ml, octreotide injvlst wwsp  50ug=1ml (50ug/ml), octreotide pdr v injsusp 10mg fl toeb, octreotide pdr v injsusp 20mg fl toeb, octreotide pdr v injsusp 30mg fl toeb",
+"vorm": "injectievloeistof, poeder voor suspensie voor injectie",
+"preferent": true,
+"datum": "2026-11-30",
+"eml": "oranje",
+"atc": "H01CB02"
+},
+{
+"stof": "Omeprazol",
+"omschrijving": "Omeprazol capsule msr 10mg, omeprazol tablet msr 10mg",
+"vorm": "maagsapresistente tablet, maagsapresistente capsule",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "oranje",
+"atc": "A02BC01"
+},
+{
+"stof": "Glimepiride",
+"omschrijving": "Glimepiride tablet 2mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "oranje",
+"atc": "A10BB12"
+},
+{
+"stof": "Topiramaat",
+"omschrijving": "Topiramaat tablet omhuld 200mg",
+"vorm": "omhulde tablet",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "geel",
+"atc": "N03AX11"
+},
+{
+"stof": "Levofloxacine",
+"omschrijving": "Levofloxacine tablet omhuld 500mg",
+"vorm": "omhulde tablet",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "rood",
+"atc": "J01MA12"
+},
+{
+"stof": "Galantamine",
+"omschrijving": "Galantamine capsule mga 16mg, galantamine capsule mga 24mg",
+"vorm": "capsule met gereguleerde afgifte",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "",
+"atc": "N06DA04"
+},
+{
+"stof": "Estradiol",
+"omschrijving": "Estradiol pleister 100ug/24uur, estradiol pleister 50ug/24uur",
+"vorm": "pleister voor transdermaal gebruik",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "geel",
+"atc": "G03CA03"
+},
+{
+"stof": "Celecoxib",
+"omschrijving": "Celecoxib capsule 100mg",
+"vorm": "capsule",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "",
+"atc": "M01AH01"
+},
+{
+"stof": "Aprepitant",
+"omschrijving": "Aprepitant capsule  80mg, aprepitant capsule 125+80mg (combiverpakking), aprepitant capsule 125mg, aprepitant pdr v suspensie 125mg",
+"vorm": "poeder voor orale suspensie, capsule",
+"preferent": true,
+"datum": "2026-11-30",
+"eml": "",
+"atc": "A04AD12"
+},
+{
+"stof": "Nafareline",
+"omschrijving": "Nafareline neusspray 200ug/do fl 80do",
+"vorm": "neusspray",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "",
+"atc": "H01CA02"
+},
+{
+"stof": "Lithiumcarbonaat",
+"omschrijving": "Lithiumcarbonaat capsule 150mg, lithiumcarbonaat capsule 250mg, lithiumcarbonaat tablet 200mg, lithiumcarbonaat tablet 300mg, lithiumcarbonaat tablet 400mg",
+"vorm": "tablet met gereguleerde afgifte, tablet, capsule",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "oranje",
+"atc": "N05AN01"
+},
+{
+"stof": "Dorzolamide",
+"omschrijving": "Dorzolamide oogdruppels 20mg/ml fl 5ml zonder benz",
+"vorm": "oogdruppels",
+"preferent": true,
+"datum": "2026-11-30",
+"eml": "geel",
+"atc": "S01EC03"
+},
+{
+"stof": "Povidon",
+"omschrijving": "Povidon oogdruppels 50mg/ml fl 10ml zonder benz",
+"vorm": "oogdruppels",
+"preferent": false,
+"datum": "2026-11-30",
+"eml": "",
+"atc": "S01XA20"
+},
+{
+"stof": "Epoetine beta",
+"omschrijving": "Epoetine beta injv wwsp  2000ie=0,3ml (6.667ie/ml), epoetine beta injv wwsp  3000ie=0,3ml(10.000ie/ml), epoetine beta injv wwsp  4000ie=0,3ml(13.333ie/ml), epoetine beta injv wwsp  5000ie=0,3ml(16.667ie/ml)",
+"vorm": "injectievloeistof",
+"preferent": false,
+"datum": "2026-11-27",
+"eml": "rood",
+"atc": "B03XA01"
+},
+{
+"stof": "Meclozine/Pyridoxine",
+"omschrijving": "Meclozine/pyridoxine tablet 12,5/25mg, meclozine/pyridoxine zetpil 12,5/25mg",
+"vorm": "tablet, zetpil",
+"preferent": false,
+"datum": "2026-11-27",
+"eml": "geel",
+"atc": "R06AE05"
+},
+{
+"stof": "Nortriptyline",
+"omschrijving": "Nortriptyline tablet 10mg, nortriptyline tablet 25mg, nortriptyline tablet 50mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-11-27",
+"eml": "oranje",
+"atc": "N06AA10"
+},
+{
+"stof": "Ipratropium",
+"omschrijving": "Ipratropium aerosol 20ug/do 200do inh",
+"vorm": "aerosol",
+"preferent": false,
+"datum": "2026-11-27",
+"eml": "rood",
+"atc": "R03BB01"
+},
+{
+"stof": "Celiprolol",
+"omschrijving": "Celiprolol tablet 400mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-11-27",
+"eml": "",
+"atc": "C07AB08"
+},
+{
+"stof": "Ifosfamide",
+"omschrijving": "Ifosfamide injectiepoeder 1g fl, ifosfamide injectiepoeder 2g fl, ifosfamide injectiepoeder 500mg fl",
+"vorm": "poeder voor injectievloeistof",
+"preferent": false,
+"datum": "2026-11-27",
+"eml": "oranje",
+"atc": "L01AA06"
+},
+{
+"stof": "Methylergometrine",
+"omschrijving": "Methylergometrine injvlst 0,2mg/ml amp 1ml",
+"vorm": "injectievloeistof",
+"preferent": false,
+"datum": "2026-11-27",
+"eml": "oranje",
+"atc": "G02AB01"
+},
+{
+"stof": "Fenobarbital",
+"omschrijving": "Fenobarbital tablet  10mg, fenobarbital tablet  50mg",
+"vorm": "drank, tablet, suspensie voor oraal gebruik",
+"preferent": false,
+"datum": "2026-11-27",
+"eml": "oranje",
+"atc": "N03AA02"
+},
+{
+"stof": "Latanoprost/Timolol",
+"omschrijving": "Timolol/latanopr oogdr 5mg/50ug/ml  0,2ml z benz, timolol/latanopr oogdr 5mg/50ug/ml fl 2,5ml benz, timolol/latanopr oogdr 5mg/50ug/ml fl 2,5ml z benz",
+"vorm": "oogdruppels",
+"preferent": true,
+"datum": "2026-11-27",
+"eml": "oranje",
+"atc": "S01EE01"
+},
+{
+"stof": "Fingolimod",
+"omschrijving": "Fingolimod capsule 0,5mg",
+"vorm": "capsule",
+"preferent": true,
+"datum": "2026-11-27",
+"eml": "",
+"atc": "L04AE01"
+},
+{
+"stof": "Megestrol",
+"omschrijving": "Megestrol tablet 160mg",
+"vorm": "tablet",
+"preferent": true,
+"datum": "2026-11-27",
+"eml": "",
+"atc": "L02AB01"
+},
+{
+"stof": "Minoxidil",
+"omschrijving": "Minoxidil tablet 10mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-11-26",
+"eml": "geel",
+"atc": "D11AX01"
+},
+{
+"stof": "Fluoresceine",
+"omschrijving": "Fluoresceine injvlst 100mg/ml (als di-na-zout) fl5",
+"vorm": "injectievloeistof",
+"preferent": false,
+"datum": "2026-11-26",
+"eml": "geel",
+"atc": "S01JA01"
+},
+{
+"stof": "Haloperidol",
+"omschrijving": "Haloperidol tablet  1mg, haloperidol tablet  5mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-11-26",
+"eml": "rood",
+"atc": "N05AD01"
+},
+{
+"stof": "Clopidogrel",
+"omschrijving": "Clopidogrel tablet   75mg",
+"vorm": "tablet",
+"preferent": false,
+"datum": "2026-11-26",
+"eml": "rood",
+"atc": "B01AC04"
+},
+{
+"stof": "Choriongonadotrofine",
+"omschrijving": "Choriongonadotrofine injectiepoeder  5000ie fl",
+"vorm": "poeder voor injectievloeistof",
+"preferent": false,
+"datum": "2026-11-26",
+"eml": "",
+"atc": "G03GA01"
+},
+{
+"stof": "Gentamicine",
+"omschrijving": "Gentamicine injvlst 10mg/ml amp 2ml, gentamicine injvlst 40mg/ml amp 10ml, gentamicine injvlst 40mg/ml amp 2ml",
+"vorm": "injectievloeistof",
+"preferent": false,
+"datum": "2026-11-26",
+"eml": "rood",
+"atc": "J01GB03"
+},
+{
+"stof": "Liraglutide",
+"omschrijving": "Liraglutide inj pen 18mg=3ml (6mg/ml) 0,6-3,0mg/do (bij obesitas en overgewicht)",
+"vorm": "injectievloeistof",
+"preferent": true,
+"datum": "2026-11-26",
+"eml": "oranje",
+"atc": "A10BJ02"
+},
 {
 "stof": "Oxybutynine",
 "omschrijving": "Oxybutynine tablet 2,5mg, oxybutynine tablet 5mg",
@@ -14,15 +671,6 @@
 "datum": "2026-11-26",
 "eml": "geel",
 "atc": "G04BD04"
-},
-{
-"stof": "Povidon",
-"omschrijving": "Povidon oogdruppels 50mg/ml fl 10ml zonder benz",
-"vorm": "oogdruppels",
-"preferent": false,
-"datum": "2026-11-25",
-"eml": "",
-"atc": "S01XA20"
 },
 {
 "stof": "Broomfenac",
@@ -50,24 +698,6 @@
 "datum": "2026-11-25",
 "eml": "oranje",
 "atc": "N06DA03"
-},
-{
-"stof": "Octreotide",
-"omschrijving": "Octreotide injvlst 200ug/ml fl 5ml, octreotide injvlst wwsp  50ug=1ml (50ug/ml), octreotide injvlst wwsp 100ug=1ml (100ug/ml), octreotide pdr v injsusp 10mg fl toeb, octreotide pdr v injsusp 20mg fl toeb, octreotide pdr v injsusp 30mg fl toeb",
-"vorm": "injectievloeistof, poeder voor suspensie voor injectie",
-"preferent": true,
-"datum": "2026-11-25",
-"eml": "oranje",
-"atc": "H01CB02"
-},
-{
-"stof": "Choriongonadotrofine",
-"omschrijving": "Choriongonadotrofine injectiepoeder  5000ie fl",
-"vorm": "poeder voor injectievloeistof",
-"preferent": false,
-"datum": "2026-11-25",
-"eml": "",
-"atc": "G03GA01"
 },
 {
 "stof": "Ritonavir",
@@ -106,15 +736,6 @@
 "atc": "N02AA03"
 },
 {
-"stof": "Esomeprazol",
-"omschrijving": "Esomeprazol capsule msr 20mg, esomeprazol capsule msr 40mg, esomeprazol tablet msr 20mg, esomeprazol tablet msr 40mg",
-"vorm": "maagsapresistente tablet, maagsapresistente capsule",
-"preferent": true,
-"datum": "2026-11-25",
-"eml": "oranje",
-"atc": "A02BC05"
-},
-{
 "stof": "Ascorbinezuur/Kaliumchloride/Macrogol/Natriumchloride/Natriumsulfaat",
 "omschrijving": "Macrogol/zouten pdr v drank (moviprep)",
 "vorm": "poeder voor drank",
@@ -122,24 +743,6 @@
 "datum": "2026-11-24",
 "eml": "rood",
 "atc": "N02BE51"
-},
-{
-"stof": "Rosuvastatine",
-"omschrijving": "Rosuvastatine tablet  5mg, rosuvastatine tablet 10mg, rosuvastatine tablet 20mg, rosuvastatine tablet 40mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-24",
-"eml": "oranje",
-"atc": "C10AA07"
-},
-{
-"stof": "Rivastigmine",
-"omschrijving": "Rivastigmine pleister 13,3mg/24 uur",
-"vorm": "pleister voor transdermaal gebruik",
-"preferent": true,
-"datum": "2026-11-24",
-"eml": "oranje",
-"atc": "N06DA03"
 },
 {
 "stof": "Allopurinol",
@@ -178,15 +781,6 @@
 "atc": "C05AD01"
 },
 {
-"stof": "Nortriptyline",
-"omschrijving": "Nortriptyline tablet 10mg, nortriptyline tablet 25mg, nortriptyline tablet 50mg",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-11-24",
-"eml": "oranje",
-"atc": "N06AA10"
-},
-{
 "stof": "Ropivacaine",
 "omschrijving": "Ropivacaine injvlst 10mg/ml amp 20ml",
 "vorm": "injectievloeistof",
@@ -194,24 +788,6 @@
 "datum": "2026-11-24",
 "eml": "",
 "atc": "N01BB09"
-},
-{
-"stof": "Denosumab",
-"omschrijving": "Denosumab injvlst wwsp 60mg=1ml (60mg/ml)",
-"vorm": "injectievloeistof",
-"preferent": true,
-"datum": "2026-11-24",
-"eml": "",
-"atc": "M05BX04"
-},
-{
-"stof": "Quetiapine",
-"omschrijving": "Quetiapine tablet fo 100mg, quetiapine tablet fo 200mg, quetiapine tablet mga  50mg, quetiapine tablet mga 150mg, quetiapine tablet mga 200mg, quetiapine tablet mga 300mg, quetiapine tablet mga 400mg",
-"vorm": "tablet met gereguleerde afgifte, filmomhulde tablet",
-"preferent": true,
-"datum": "2026-11-24",
-"eml": "oranje",
-"atc": "N05AH04"
 },
 {
 "stof": "Etoricoxib",
@@ -223,24 +799,6 @@
 "atc": "M01AH05"
 },
 {
-"stof": "Levothyroxine",
-"omschrijving": "Levothyroxine tablet  50ug (natrium)",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-11-24",
-"eml": "rood",
-"atc": "H03AA01"
-},
-{
-"stof": "Foliumzuur",
-"omschrijving": "Foliumzuur tablet 5mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-24",
-"eml": "oranje",
-"atc": "B03BB01"
-},
-{
 "stof": "Valaciclovir",
 "omschrijving": "Valaciclovir tablet  250mg, valaciclovir tablet  500mg",
 "vorm": "tablet",
@@ -248,15 +806,6 @@
 "datum": "2026-11-24",
 "eml": "rood",
 "atc": "J05AB11"
-},
-{
-"stof": "Ebastine",
-"omschrijving": "Ebastine orodisp tablet 10mg",
-"vorm": "orodispergeerbare tablet",
-"preferent": true,
-"datum": "2026-11-24",
-"eml": "",
-"atc": "R06AX22"
 },
 {
 "stof": "Simvastatine",
@@ -295,15 +844,6 @@
 "atc": "G02CB03"
 },
 {
-"stof": "Latanoprost/Timolol",
-"omschrijving": "Timolol/latanopr oogdr 5mg/50ug/ml  0,2ml z benz, timolol/latanopr oogdr 5mg/50ug/ml fl 2,5ml benz, timolol/latanopr oogdr 5mg/50ug/ml fl 2,5ml z benz",
-"vorm": "oogdruppels",
-"preferent": true,
-"datum": "2026-11-24",
-"eml": "oranje",
-"atc": "S01EE01"
-},
-{
 "stof": "Carbamazepine",
 "omschrijving": "Carbamazepine tablet 100mg",
 "vorm": "tablet",
@@ -338,96 +878,6 @@
 "datum": "2026-11-23",
 "eml": "oranje",
 "atc": "N06AB06"
-},
-{
-"stof": "Itraconazol",
-"omschrijving": "Itraconazol capsule 100mg",
-"vorm": "capsule",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "geel",
-"atc": "J02AC02"
-},
-{
-"stof": "Zolmitriptan",
-"omschrijving": "Zolmitriptan orodisp tablet 2,5mg, zolmitriptan tablet omhuld 2,5mg",
-"vorm": "orodispergeerbare tablet, omhulde tablet",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "geel",
-"atc": "N02CC03"
-},
-{
-"stof": "Tamsulosine",
-"omschrijving": "Tamsulosine tablet mga 0,4mg",
-"vorm": "capsule met gereguleerde afgifte, tablet met gereguleerde afgifte",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "geel",
-"atc": "G04CA02"
-},
-{
-"stof": "Aprepitant",
-"omschrijving": "Aprepitant capsule  80mg, aprepitant capsule 125+80mg (combiverpakking), aprepitant capsule 125mg, aprepitant pdr v suspensie 125mg",
-"vorm": "poeder voor orale suspensie, capsule",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "",
-"atc": "A04AD12"
-},
-{
-"stof": "Atomoxetine",
-"omschrijving": "Atomoxetine capsule  10mg, atomoxetine capsule  18mg, atomoxetine capsule  40mg ,atomoxetine capsule 10 mg",
-"vorm": "capsule",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "",
-"atc": "N06BA09"
-},
-{
-"stof": "Bisacodyl",
-"omschrijving": "Bisacodyl tablet msr 5mg",
-"vorm": "maagsapresistente tablet",
-"preferent": false,
-"datum": "2026-11-23",
-"eml": "geel",
-"atc": "A06AB02"
-},
-{
-"stof": "Eplerenon",
-"omschrijving": "Eplerenon tablet 25mg, eplerenon tablet 50mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "oranje",
-"atc": "C03DA04"
-},
-{
-"stof": "Fexofenadine",
-"omschrijving": "Fexofenadine tablet omhuld 120mg, fexofenadine tablet omhuld 180mg",
-"vorm": "omhulde tablet",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "",
-"atc": "R06AX26"
-},
-{
-"stof": "Deferasirox",
-"omschrijving": "Deferasirox tablet  90mg, deferasirox tablet 180mg, deferasirox tablet 360mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "",
-"atc": "V03AC03"
-},
-{
-"stof": "Lithiumcarbonaat",
-"omschrijving": "Lithiumcarbonaat capsule 150mg, lithiumcarbonaat capsule 250mg, lithiumcarbonaat tablet 200mg, lithiumcarbonaat tablet 300mg, lithiumcarbonaat tablet 400mg",
-"vorm": "tablet met gereguleerde afgifte, tablet, capsule",
-"preferent": false,
-"datum": "2026-11-23",
-"eml": "oranje",
-"atc": "N05AN01"
 },
 {
 "stof": "Damoctocog alfa pegol",
@@ -475,15 +925,6 @@
 "atc": "R06AD02"
 },
 {
-"stof": "Valproinezuur",
-"omschrijving": "Valproinezuur tablet mga 300mg (zuur+na-zout), valproinezuur tablet mga 500mg (zuur+na-zout)",
-"vorm": "granulaat met gereguleerde afgifte, tablet met gereguleerde afgifte, maagsapresistente tablet",
-"preferent": true,
-"datum": "2026-11-23",
-"eml": "rood",
-"atc": "N03AG01"
-},
-{
 "stof": "Pneumokokkenvaccin",
 "omschrijving": "Pneumokokkenvaccin 23 typen injvlst wwsp 0,5ml",
 "vorm": "injectievloeistof",
@@ -500,15 +941,6 @@
 "datum": "2026-11-20",
 "eml": "rood",
 "atc": "S01FA01"
-},
-{
-"stof": "Fenobarbital",
-"omschrijving": "Fenobarbital tablet  10mg, fenobarbital tablet  50mg",
-"vorm": "drank, tablet, suspensie voor oraal gebruik",
-"preferent": false,
-"datum": "2026-11-20",
-"eml": "oranje",
-"atc": "N03AA02"
 },
 {
 "stof": "Dinoproston",
@@ -547,15 +979,6 @@
 "atc": "C09DA03"
 },
 {
-"stof": "Pregabaline",
-"omschrijving": "Pregabaline capsule  25mg, pregabaline capsule  75mg, pregabaline capsule 150mg, pregabaline capsule 300mg",
-"vorm": "capsule",
-"preferent": true,
-"datum": "2026-11-20",
-"eml": "oranje",
-"atc": "N02BF02"
-},
-{
 "stof": "Zopiclon",
 "omschrijving": "Zopiclon tablet 7,5mg",
 "vorm": "tablet",
@@ -563,15 +986,6 @@
 "datum": "2026-11-20",
 "eml": "geel",
 "atc": "N05CF01"
-},
-{
-"stof": "Atorvastatine",
-"omschrijving": "Atorvastatine tablet 10mg, atorvastatine tablet 20mg, atorvastatine tablet 40mg, atorvastatine tablet 80mg",
-"vorm": "kauwtablet, tablet",
-"preferent": true,
-"datum": "2026-11-20",
-"eml": "oranje",
-"atc": "C10AA05"
 },
 {
 "stof": "Ibandroninezuur",
@@ -583,51 +997,6 @@
 "atc": "M05BA06"
 },
 {
-"stof": "Candesartan",
-"omschrijving": "Candesartan tablet  8mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-19",
-"eml": "oranje",
-"atc": "C09CA06"
-},
-{
-"stof": "Galantamine",
-"omschrijving": "Galantamine capsule mga 16mg, galantamine capsule mga 24mg",
-"vorm": "capsule met gereguleerde afgifte",
-"preferent": false,
-"datum": "2026-11-19",
-"eml": "",
-"atc": "N06DA04"
-},
-{
-"stof": "Olanzapine",
-"omschrijving": "Olanzapine orodisp tablet 10mg, olanzapine orodisp tablet 15mg, olanzapine orodisp tablet 20mg, olanzapine orodisp tablet 5mg, olanzapine tablet  2,5mg, olanzapine tablet  5mg, olanzapine tablet 10mg, olanzapine tablet 15mg, olanzapine tablet 20mg",
-"vorm": "orodispergeerbare tablet, tablet",
-"preferent": true,
-"datum": "2026-11-19",
-"eml": "oranje",
-"atc": "N05AH03"
-},
-{
-"stof": "Finasteride",
-"omschrijving": "Finasteride tablet 1mg",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-11-19",
-"eml": "geel",
-"atc": "G04CB01"
-},
-{
-"stof": "Gabapentine",
-"omschrijving": "Gabapentine capsule 100mg, gabapentine capsule 300mg, gabapentine capsule 400mg, gabapentine tablet 600mg",
-"vorm": "tablet, capsule",
-"preferent": true,
-"datum": "2026-11-19",
-"eml": "oranje",
-"atc": "N02BF01"
-},
-{
 "stof": "Rivaroxaban",
 "omschrijving": "Rivaroxaban tablet 20mg",
 "vorm": "tablet",
@@ -635,15 +1004,6 @@
 "datum": "2026-11-19",
 "eml": "rood",
 "atc": "B01AF01"
-},
-{
-"stof": "Amlodipine/Valsartan",
-"omschrijving": "Amlodipine/valsartan tablet  5/ 80mg, amlodipine/valsartan tablet  5/160mg, amlodipine/valsartan tablet 10/160mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-19",
-"eml": "oranje",
-"atc": "C08CA01"
 },
 {
 "stof": "Cinacalcet",
@@ -662,24 +1022,6 @@
 "datum": "2026-11-19",
 "eml": "",
 "atc": "J05AF10"
-},
-{
-"stof": "Fenylefrine",
-"omschrijving": "Fenylefrine oogdr  25mg/ml minim 0,5ml zonder benz, fenylefrine oogdr  50mg/ml minim 0,4ml z benzalk",
-"vorm": "oogdruppels",
-"preferent": false,
-"datum": "2026-11-19",
-"eml": "rood",
-"atc": "S01FB01"
-},
-{
-"stof": "Carbidopa/Levodopa",
-"omschrijving": "Levodopa/carbidopa tablet   50/12,5mg, levodopa/carbidopa tablet  100/10mg, levodopa/carbidopa tablet  100/25mg, levodopa/carbidopa tablet  250/25mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-19",
-"eml": "oranje",
-"atc": "N04BA02"
 },
 {
 "stof": "Podofyllotoxine",
@@ -772,24 +1114,6 @@
 "atc": "J04AB02"
 },
 {
-"stof": "Estradiol",
-"omschrijving": "Estradiol pleister 50ug/24uur",
-"vorm": "pleister voor transdermaal gebruik",
-"preferent": true,
-"datum": "2026-11-18",
-"eml": "geel",
-"atc": "G03CA03"
-},
-{
-"stof": "Topiramaat",
-"omschrijving": "Topiramaat tablet omhuld 100mg, topiramaat tablet omhuld 200mg",
-"vorm": "omhulde tablet",
-"preferent": false,
-"datum": "2026-11-18",
-"eml": "geel",
-"atc": "N03AX11"
-},
-{
 "stof": "Diclofenac",
 "omschrijving": "Diclofenac-natrium tablet mga  75mg",
 "vorm": "omhulde tablet, tablet met gereguleerde afgifte, maagsapresistente tablet",
@@ -817,33 +1141,6 @@
 "atc": "L04AX03"
 },
 {
-"stof": "Clobazam",
-"omschrijving": "Clobazam tablet 20mg",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-11-17",
-"eml": "",
-"atc": "N05BA09"
-},
-{
-"stof": "Morfine",
-"omschrijving": "Morfine tablet mga  10mg (sulfaat), morfine tablet mga  15mg (sulfaat), morfine tablet mga  30mg (sulfaat)",
-"vorm": "tablet met gereguleerde afgifte, tablet",
-"preferent": false,
-"datum": "2026-11-17",
-"eml": "rood",
-"atc": "N02AA01"
-},
-{
-"stof": "Irbesartan",
-"omschrijving": "Irbesartan tablet  75mg, irbesartan tablet 150mg, irbesartan tablet 300mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-17",
-"eml": "oranje",
-"atc": "C09CA04"
-},
-{
 "stof": "Oxazepam",
 "omschrijving": "Oxazepam tablet 10mg",
 "vorm": "tablet",
@@ -851,15 +1148,6 @@
 "datum": "2026-11-17",
 "eml": "geel",
 "atc": "N05BA04"
-},
-{
-"stof": "Levofloxacine",
-"omschrijving": "Levofloxacine tablet omhuld 500mg",
-"vorm": "omhulde tablet",
-"preferent": false,
-"datum": "2026-11-17",
-"eml": "rood",
-"atc": "J01MA12"
 },
 {
 "stof": "Flurazepam",
@@ -889,24 +1177,6 @@
 "atc": "N05BA01"
 },
 {
-"stof": "Nifedipine",
-"omschrijving": "Nifedipine tablet mga 30mg, nifedipine tablet mga 60mg",
-"vorm": "tablet met gereguleerde afgifte",
-"preferent": true,
-"datum": "2026-11-17",
-"eml": "geel",
-"atc": "C08CA05"
-},
-{
-"stof": "Lacosamide",
-"omschrijving": "Lacosamide tablet  50mg, lacosamide tablet 100mg, lacosamide tablet 150mg",
-"vorm": "tablet",
-"preferent": true,
-"datum": "2026-11-17",
-"eml": "",
-"atc": "N03AX18"
-},
-{
 "stof": "Febuxostat",
 "omschrijving": "Febuxostat tablet  80mg, febuxostat tablet 120mg",
 "vorm": "tablet",
@@ -923,15 +1193,6 @@
 "datum": "2026-11-16",
 "eml": "",
 "atc": "J01XX05"
-},
-{
-"stof": "Ifosfamide",
-"omschrijving": "Ifosfamide injectiepoeder 1g fl, ifosfamide injectiepoeder 2g fl, ifosfamide injectiepoeder 500mg fl",
-"vorm": "poeder voor injectievloeistof",
-"preferent": false,
-"datum": "2026-11-13",
-"eml": "oranje",
-"atc": "L01AA06"
 },
 {
 "stof": "Aclidinium/Formoterol",
@@ -979,15 +1240,6 @@
 "atc": ""
 },
 {
-"stof": "Acetylsalicylzuur",
-"omschrijving": "Acetylsalicylzuur dispertablet 80mg",
-"vorm": "dispergeerbare tablet",
-"preferent": true,
-"datum": "2026-11-12",
-"eml": "rood",
-"atc": "N02BA01"
-},
-{
 "stof": "Azelastine/Fluticason",
 "omschrijving": "Azelastine/fluticason neusspray 137/50ug/do 120 do",
 "vorm": "neusspray",
@@ -1006,15 +1258,6 @@
 "atc": "N02CC04"
 },
 {
-"stof": "Naratriptan",
-"omschrijving": "Naratriptan tablet omhuld 2,5mg",
-"vorm": "omhulde tablet",
-"preferent": true,
-"datum": "2026-11-12",
-"eml": "",
-"atc": "N02CC02"
-},
-{
 "stof": "Pravastatine",
 "omschrijving": "Pravastatine tablet 10mg",
 "vorm": "tablet",
@@ -1022,15 +1265,6 @@
 "datum": "2026-11-12",
 "eml": "geel",
 "atc": "C10AA03"
-},
-{
-"stof": "Celecoxib",
-"omschrijving": "Celecoxib capsule 100mg",
-"vorm": "capsule",
-"preferent": false,
-"datum": "2026-11-12",
-"eml": "",
-"atc": "M01AH01"
 },
 {
 "stof": "Sojaolie, gezuiverd",
@@ -1058,15 +1292,6 @@
 "datum": "2026-11-12",
 "eml": "oranje",
 "atc": "L01BC06"
-},
-{
-"stof": "Clopidogrel",
-"omschrijving": "Clopidogrel tablet   75mg",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-11-12",
-"eml": "rood",
-"atc": "B01AC04"
 },
 {
 "stof": "Amoxicilline/Clavulaanzuur",
@@ -1121,15 +1346,6 @@
 "datum": "2026-11-11",
 "eml": "rood",
 "atc": "N02AE01"
-},
-{
-"stof": "Mebendazol",
-"omschrijving": "Mebendazol tablet 100mg",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-11-10",
-"eml": "geel",
-"atc": "P02CA01"
 },
 {
 "stof": "Beclometason",
@@ -1249,15 +1465,6 @@
 "atc": "N05CD08"
 },
 {
-"stof": "Minoxidil",
-"omschrijving": "Minoxidil tablet 10mg",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-11-06",
-"eml": "geel",
-"atc": "D11AX01"
-},
-{
 "stof": "Budesonide",
 "omschrijving": "Budesonide vernevelvlst 0,25mg/ml patr 2ml",
 "vorm": "vernevelvloeistof",
@@ -1375,15 +1582,6 @@
 "atc": "A03FA01"
 },
 {
-"stof": "Pegvisomant",
-"omschrijving": "Pegvisomant injectiepoeder 30mg fl",
-"vorm": "poeder voor injectievloeistof",
-"preferent": false,
-"datum": "2026-10-30",
-"eml": "",
-"atc": "H01AX01"
-},
-{
 "stof": "Amlodipine",
 "omschrijving": "Amlodipine susp oraal 1mg/ml",
 "vorm": "drank, suspensie voor oraal gebruik",
@@ -1409,15 +1607,6 @@
 "datum": "2026-10-29",
 "eml": "rood",
 "atc": "S01AA01"
-},
-{
-"stof": "Fluticason/Salmeterol",
-"omschrijving": "Salmeterol/fluticason aerosol 25/125ug/do 120do, salmeterol/fluticason aerosol 25/250ug/do 120do",
-"vorm": "aerosol",
-"preferent": false,
-"datum": "2026-10-29",
-"eml": "geel",
-"atc": "D07AC17"
 },
 {
 "stof": "Avibactam/Aztreonam",
@@ -1447,15 +1636,6 @@
 "atc": "D07AC17"
 },
 {
-"stof": "Gentamicine",
-"omschrijving": "Gentamicine injvlst 10mg/ml amp 2ml, gentamicine injvlst 40mg/ml amp 10ml, gentamicine injvlst 40mg/ml amp 2ml",
-"vorm": "injectievloeistof",
-"preferent": false,
-"datum": "2026-10-29",
-"eml": "rood",
-"atc": "J01GB03"
-},
-{
 "stof": "Dexamethason/Framycetine/Gramicidine",
 "omschrijving": "Dexamethason/framycetine/gramicidine oordr",
 "vorm": "oordruppels",
@@ -1463,24 +1643,6 @@
 "datum": "2026-10-28",
 "eml": "geel",
 "atc": "S02CA06"
-},
-{
-"stof": "Miconazol",
-"omschrijving": "Miconazol creme 20mg/g, miconazol opl cutaan 20mg/ml",
-"vorm": "oplossing voor cutaan gebruik, creme",
-"preferent": false,
-"datum": "2026-10-28",
-"eml": "geel",
-"atc": "A01AB09"
-},
-{
-"stof": "Glimepiride",
-"omschrijving": "Glimepiride tablet 2mg",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-10-28",
-"eml": "oranje",
-"atc": "A10BB12"
 },
 {
 "stof": "Dipyridamol",
@@ -1492,15 +1654,6 @@
 "atc": "B01AC07"
 },
 {
-"stof": "Omeprazol",
-"omschrijving": "Omeprazol capsule msr 10mg, omeprazol tablet msr 10mg",
-"vorm": "maagsapresistente tablet, maagsapresistente capsule",
-"preferent": false,
-"datum": "2026-10-28",
-"eml": "oranje",
-"atc": "A02BC01"
-},
-{
 "stof": "Mitoxantron",
 "omschrijving": "Mitoxantron infopl conc 2mg/ml fl 10ml",
 "vorm": "concentraat voor oplossing voor infusie",
@@ -1508,15 +1661,6 @@
 "datum": "2026-10-28",
 "eml": "oranje",
 "atc": "L01DB07"
-},
-{
-"stof": "Haloperidol",
-"omschrijving": "Haloperidol tablet  1mg, haloperidol tablet  5mg",
-"vorm": "tablet",
-"preferent": false,
-"datum": "2026-10-28",
-"eml": "rood",
-"atc": "N05AD01"
 },
 {
 "stof": "Mitomycine",
@@ -1528,33 +1672,6 @@
 "atc": "L01DC03"
 },
 {
-"stof": "Felodipine",
-"omschrijving": "Felodipine tablet mga  5mg",
-"vorm": "tablet met gereguleerde afgifte",
-"preferent": false,
-"datum": "2026-10-27",
-"eml": "oranje",
-"atc": "C08CA02"
-},
-{
-"stof": "Dutasteride/Tamsulosine",
-"omschrijving": "Dutasteride/tamsulosine capsule 0,5/0,4mg",
-"vorm": "capsule",
-"preferent": false,
-"datum": "2026-10-27",
-"eml": "geel",
-"atc": "G04CB02"
-},
-{
-"stof": "Levocetirizine",
-"omschrijving": "Levocetirizine tablet fo 5mg",
-"vorm": "drank, filmomhulde tablet",
-"preferent": false,
-"datum": "2026-10-26",
-"eml": "geel",
-"atc": "R06AE09"
-},
-{
 "stof": "Colecalciferol",
 "omschrijving": "Colecalciferol capsule  25.000ie",
 "vorm": "capsule",
@@ -1562,15 +1679,6 @@
 "datum": "2026-10-26",
 "eml": "",
 "atc": "A11CC05"
-},
-{
-"stof": "Dorzolamide",
-"omschrijving": "Dorzolamide oogdruppels 20mg/ml fl 5ml zonder benz",
-"vorm": "oogdruppels",
-"preferent": true,
-"datum": "2026-10-26",
-"eml": "geel",
-"atc": "S01EC03"
 },
 {
 "stof": "Dexamethason",
@@ -1582,42 +1690,6 @@
 "atc": "S02CA06"
 },
 {
-"stof": "Methylergometrine",
-"omschrijving": "Methylergometrine injvlst 0,2mg/ml amp 1ml",
-"vorm": "injectievloeistof",
-"preferent": false,
-"datum": "2026-10-26",
-"eml": "oranje",
-"atc": "G02AB01"
-},
-{
-"stof": "Calciumcarbonaat/Colecalciferol",
-"omschrijving": "Calciumcarb/colecalc kauwtb 2,5g/880ie (1000mg ca)",
-"vorm": "kauwtablet",
-"preferent": false,
-"datum": "2026-10-22",
-"eml": "geel",
-"atc": "A02AD01"
-},
-{
-"stof": "Isotretinoine",
-"omschrijving": "Isotretinoine capsule zacht 10mg, isotretinoine capsule zacht 20mg",
-"vorm": "capsule, zacht, capsule, zacht",
-"preferent": true,
-"datum": "2026-10-22",
-"eml": "geel",
-"atc": "D10BA01"
-},
-{
-"stof": "Fentanyl",
-"omschrijving": "Fentanyl pleister 100 ug/uur, fentanyl pleister 12 ug/uur, fentanyl pleister 25 ug/uur, fentanyl pleister 50 ug/uur, fentanyl pleister 75 ug/uur",
-"vorm": "pleister voor transdermaal gebruik",
-"preferent": true,
-"datum": "2026-10-21",
-"eml": "rood",
-"atc": "N01AH01"
-},
-{
 "stof": "Metronidazol",
 "omschrijving": "Metronidazol creme 10mg/g vaselinelanette, metronidazol creme 20mg/g vaselinelanette",
 "vorm": "creme",
@@ -1625,15 +1697,6 @@
 "datum": "2026-10-21",
 "eml": "rood",
 "atc": "G01AF01"
-},
-{
-"stof": "Mycofenolzuur",
-"omschrijving": "Mycofenolaat mofetil capsule 250mg, mycofenolaat mofetil tablet 500mg",
-"vorm": "suspensie voor oraal gebruik, tablet, capsule",
-"preferent": false,
-"datum": "2026-10-21",
-"eml": "oranje",
-"atc": "L04AA06"
 },
 {
 "stof": "Lasmiditan",
@@ -1697,15 +1760,6 @@
 "datum": "2026-10-16",
 "eml": "rood",
 "atc": "N01AH06"
-},
-{
-"stof": "Ipratropium",
-"omschrijving": "Ipratropium aerosol 20ug/do 200do inh",
-"vorm": "aerosol",
-"preferent": false,
-"datum": "2026-10-16",
-"eml": "rood",
-"atc": "R03BB01"
 },
 {
 "stof": "Venlafaxine",
@@ -1805,15 +1859,6 @@
 "datum": "2026-10-15",
 "eml": "",
 "atc": "D07BB01"
-},
-{
-"stof": "Amoxicilline/Clavulaanzuur",
-"omschrijving": "Amoxicilline/clavulaanzuur infpdr 2000/200mg fl, amoxicilline/clavulaanzuur injpdr 1000/100mg fl, amoxicilline/clavulaanzuur injpdr 1000/200mg fl",
-"vorm": "poeder voor injectievloeistof, poeder voor oplossing voor infusie",
-"preferent": true,
-"datum": "2026-10-13",
-"eml": "rood",
-"atc": "J01CR02"
 },
 {
 "stof": "Sotalol",
@@ -1933,15 +1978,6 @@
 "atc": "A03FA01"
 },
 {
-"stof": "Epoetine beta",
-"omschrijving": "Epoetine beta injv wwsp  2000ie=0,3ml (6.667ie/ml), epoetine beta injv wwsp  3000ie=0,3ml(10.000ie/ml), epoetine beta injv wwsp  4000ie=0,3ml(13.333ie/ml), epoetine beta injv wwsp  5000ie=0,3ml(16.667ie/ml)",
-"vorm": "injectievloeistof",
-"preferent": false,
-"datum": "2026-09-25",
-"eml": "rood",
-"atc": "B03XA01"
-},
-{
 "stof": "Hyaluronidase",
 "omschrijving": "Hyaluronidase injectiepoeder 150ie fl",
 "vorm": "poeder voor injectievloeistof",
@@ -2023,15 +2059,6 @@
 "atc": "C03CA01"
 },
 {
-"stof": "Fingolimod",
-"omschrijving": "Fingolimod capsule 0,5mg",
-"vorm": "capsule",
-"preferent": true,
-"datum": "2026-09-10",
-"eml": "",
-"atc": "L04AE01"
-},
-{
 "stof": "Gliclazide",
 "omschrijving": "Gliclazide tablet mga 30mg, gliclazide tablet mga 80mg",
 "vorm": "tablet met gereguleerde afgifte",
@@ -2048,24 +2075,6 @@
 "datum": "2026-09-08",
 "eml": "geel",
 "atc": "A11CC04"
-},
-{
-"stof": "Meclozine/Pyridoxine",
-"omschrijving": "Meclozine/pyridoxine tablet 12,5/25mg, meclozine/pyridoxine zetpil 12,5/25mg",
-"vorm": "tablet, zetpil",
-"preferent": false,
-"datum": "2026-09-04",
-"eml": "geel",
-"atc": "R06AE05"
-},
-{
-"stof": "Tobramycine",
-"omschrijving": "Tobramycine vernevelvlst  60mg/ml amp 5ml",
-"vorm": "vernevelvloeistof",
-"preferent": true,
-"datum": "2026-09-04",
-"eml": "rood",
-"atc": "S01AA12"
 },
 {
 "stof": "Propranolol",
@@ -2093,15 +2102,6 @@
 "datum": "2026-08-27",
 "eml": "",
 "atc": "V08CA02"
-},
-{
-"stof": "Liraglutide",
-"omschrijving": "Liraglutide inj pen 18mg=3ml (6mg/ml) 0,6-3,0mg/do (bij obesitas en overgewicht)",
-"vorm": "injectievloeistof",
-"preferent": false,
-"datum": "2026-08-27",
-"eml": "oranje",
-"atc": "A10BJ02"
 },
 {
 "stof": "Oxytocine",
@@ -2354,42 +2354,6 @@
 "datum": "2026-06-11",
 "eml": "",
 "atc": "L01EK03"
-},
-{
-"stof": "Cisatracurium",
-"omschrijving": "Cisatracurium injvlst 2mg/ml amp  2,5ml",
-"vorm": "injectievloeistof",
-"preferent": false,
-"datum": "2026-05-12",
-"eml": "",
-"atc": "M03AC11"
-},
-{
-"stof": "Fluoresceine",
-"omschrijving": "Fluoresceine injvlst 100mg/ml (als di-na-zout) fl5",
-"vorm": "injectievloeistof",
-"preferent": false,
-"datum": "2026-05-11",
-"eml": "geel",
-"atc": "S01JA01"
-},
-{
-"stof": "Levobupivacaine",
-"omschrijving": "Levobupivacaine infvlst 1,25mg/ml zak 100ml",
-"vorm": "injectievloeistof, infusievloeistof",
-"preferent": false,
-"datum": "2026-05-08",
-"eml": "rood",
-"atc": "N01BB10"
-},
-{
-"stof": "Ipratropium",
-"omschrijving": "Ipratropium vernevelvlst 250ug/ml patr 1ml",
-"vorm": "vernevelvloeistof",
-"preferent": false,
-"datum": "2026-04-07",
-"eml": "rood",
-"atc": "R03BB01"
 }
 ]
 }

@@ -1,9 +1,54 @@
 {
-"generated": "2026-11-26",
+"generated": "2026-12-02",
 "source": "https://www.cbg-meb.nl/onderwerpen/handelsvergunning-productinformatie-vereisten/hv-tijdelijk-afwijkende-verpakking",
-"count": 216,
-"on_eml": 100,
+"count": 221,
+"on_eml": 102,
 "items": [
+{
+"product": "Bortezomib Accord 2,5mg/ml oplossing voor injectie",
+"mah": "Accord Healthcare SLU",
+"reg": "126670 EU-nummer: EU/1/15/1019",
+"reg_type": "RVG",
+"datum": "2026-12-01",
+"atc": "L01XG01",
+"eml": ""
+},
+{
+"product": "Aciclovir Accord 25 mg/ml concentraat voor oplossing voor infusie",
+"mah": "Accord Healthcare B.V.",
+"reg": "124028",
+"reg_type": "RVG",
+"datum": "2026-12-01",
+"atc": "J05AB01",
+"eml": "rood"
+},
+{
+"product": "Frehemgo 1,6 mg, 4 mg, 9 mg, 20 mg en 46 mg, oplossing voor injectie",
+"mah": "Novo Nordisk",
+"reg": "",
+"reg_type": "",
+"datum": "2026-12-01",
+"atc": "",
+"eml": ""
+},
+{
+"product": "Fucithalmic 10 mg/g ooggel",
+"mah": "Amdipharm Limited",
+"reg": "11902",
+"reg_type": "RVG",
+"datum": "2026-11-30",
+"atc": "S01AA13",
+"eml": ""
+},
+{
+"product": "Influvac, suspensie voor injectie in voorgevulde spuit 0,5 ml",
+"mah": "Mylan Healthcare B.V.",
+"reg": "22289",
+"reg_type": "RVG",
+"datum": "2026-11-27",
+"atc": "J07BB02",
+"eml": "oranje"
+},
 {
 "product": "Vaxigrip, suspensie voor injectie in een voorgevulde spuit",
 "mah": "Sanofi Winthrop Industrie",

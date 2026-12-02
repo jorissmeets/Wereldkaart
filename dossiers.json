@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-12-02",
  "bron": "https://lcg.nl/actuele-tekortendossiers/",
  "dossiers": [
   {
@@ -18,7 +18,7 @@
    "title": "Ifosfamide (Holoxan)",
    "atc": "L01AA06",
    "phase": "Therapeutische coördinatiefase",
-   "updated": "2026-09-09",
+   "updated": "2026-11-27",
    "published": "2026-02-06",
    "url": "https://lcg.nl/medicijnentekort/ifosfamide-holoxan/"
   },
@@ -38,7 +38,7 @@
    "title": "Methylergometrine (i.v.)",
    "atc": "G02AB01",
    "phase": "Logistieke coördinatiefase",
-   "updated": "2026-11-19",
+   "updated": "2026-11-27",
    "published": "2026-06-04",
    "url": "https://lcg.nl/medicijnentekort/methylergometrine/"
   },
@@ -98,7 +98,7 @@
    "title": "Natriumperchloraat",
    "atc": "",
    "phase": "Inventarisatie",
-   "updated": "2026-11-23",
+   "updated": "2026-11-27",
    "published": "2026-11-23",
    "url": "https://lcg.nl/medicijnentekort/natriumperchloraat/"
   },

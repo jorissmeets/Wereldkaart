@@ -1,0 +1,60 @@
+country_code,country_name,source,medicine_name,active_substance,strength,dosage_form,package_size,product_no,shortage_start,estimated_end,status,scraped_at,atc_code,prk
+BG,Bulgaria,SESPA,Glimegamma,Glimepiride,3 mg,Tablet,30,1504,,,shortage,2026-12-02T13:01:30.606011,A10BB12,44458
+BG,Bulgaria,SESPA,Glimegamma,Glimepiride,4 mg,Tablet,30,1505,,,shortage,2026-12-02T13:01:30.606028,A10BB12,44466
+BG,Bulgaria,SESPA,Jardiance,Empagliflozin,10 mg,Film-coated tablet,30,4043,,,shortage,2026-12-02T13:01:30.606036,A10BK03,119407
+BG,Bulgaria,SESPA,Forxiga,Dapagliflozin,10 mg,Film-coated tablet,30,3444,,,shortage,2026-12-02T13:01:30.606044,A10BK01,104779
+BG,Bulgaria,SESPA,Transmetil,Ademetionine,500 mg,Gastro-resistant tablet,10,3049,,,shortage,2026-12-02T13:01:30.606050,A16AA02,
+BG,Bulgaria,SESPA,Elocta,coagulation factor VIII (efmoroctocog alfa),1000 IU (333 IU/ml - 3 ml) IU,Powder and solvent for solution for injection,1,15668,,,shortage,2026-12-02T13:01:30.606057,B02BD02,129321
+BG,Bulgaria,SESPA,Elocta,coagulation factor VIII (efmoroctocog alfa),3000 IU,Powder and solvent for solution for injection,1,16051,,,shortage,2026-12-02T13:01:30.606063,B02BD02,129364
+BG,Bulgaria,SESPA,Alprolix,Coagulation factor IX,1000 IU,Powder and solvent for solution for injection,1,15906,,,shortage,2026-12-02T13:01:30.606070,B02BD01,
+BG,Bulgaria,SESPA,Alprolix,Coagulation factor IX,250 IU,Powder and solvent for solution for injection,1,15904,,,shortage,2026-12-02T13:01:30.606076,B02BD01,
+BG,Bulgaria,SESPA,BeneFIX,Coagulation factor IX (nonacog alfa),500 IU (100 mg/ml - 5 ml),Powder and solvent for solution for injection,1,1849,,,shortage,2026-12-02T13:01:30.606082,B02BD01,
+BG,Bulgaria,SESPA,Firazyr,Icatibant,10 mg/ml-3 ml,Solution for injection,3,16356,,,shortage,2026-12-02T13:01:30.606089,B06AC02,128635
+BG,Bulgaria,SESPA,Dipperam,"Amlodipine, Valsartan",5 mg/160 mg,Film-coated tablet,28,16030,,,shortage,2026-12-02T13:01:30.606095,,
+BG,Bulgaria,SESPA,Olmezide AM,"Olmesartan medoxomil, Amlodipine",20 mg/5 mg,Film-coated tablet,30,16353,,,shortage,2026-12-02T13:01:30.606101,,
+BG,Bulgaria,SESPA,Lyrica,Pregabalin,75 mg,"Capsule, hard",56,3298,,,shortage,2026-12-02T13:01:30.606108,N02BF02,75701
+BG,Bulgaria,SESPA,Trevicta,Paliperidone,525 mg,Prolonged-release suspension for injection,1,15532,,,shortage,2026-12-02T13:01:30.606114,N05AX13,132551
+BG,Bulgaria,SESPA,Human Albumin 50 g/l Baxalta,Albumin,50 g/l - 250 ml,Solution for infusion,1,1664,,,shortage,2026-12-02T13:01:30.606121,B05AA01,69663
+BG,Bulgaria,SESPA,Olimel N9E,Combinations,2000 ml,Emulsion for infusion,1,1002,,,shortage,2026-12-02T13:01:30.606127,A01AA30,
+BG,Bulgaria,SESPA,Keytruda,Pembrolizumab,25 mg/ml - 4 ml,Concentrate for solution for infusion,1,15839,,,shortage,2026-12-02T13:01:30.606133,L01FF02,136328
+BG,Bulgaria,SESPA,Zytiga,Abiraterone,500 mg,Film-coated tablet,60,16148,,,shortage,2026-12-02T13:01:30.606139,L02BX03,136913
+BG,Bulgaria,SESPA,Profol,Propofol,10 mg/ml - 50 ml,Emulsion for infusion,1,385,,,shortage,2026-12-02T13:01:30.606145,N01AX10,80322
+BG,Bulgaria,SESPA,Bendafolin,Calcium folinate,10 mg/ml - 50 ml,Solution for injection,1,2574,,,shortage,2026-12-02T13:01:30.606152,V03AF03,67350
+BG,Bulgaria,SESPA,Sotagamma,Sotalol,80 mg,Tablet,50,16650,,,shortage,2026-12-02T13:01:30.606158,C07AA07,2879
+BG,Bulgaria,SESPA,Valtricom,"Amlodipine, Valsartan, Hydrochlorothiazide",5 mg/160 mg/12.5 mg,Film-coated tablet,30,16666,,,shortage,2026-12-02T13:01:30.606164,,
+BG,Bulgaria,SESPA,Tremfya,Guselkumab,100 mg/ml - 1ml ml,Solution for injection,1,16709,,,shortage,2026-12-02T13:01:30.606171,L04AC16,148687
+BG,Bulgaria,SESPA,Kopaq,Iohexol,300 mg I/ml - 100 ml,Solution for injection,1,16810,,,shortage,2026-12-02T13:01:30.606177,V08AB02,18503
+BG,Bulgaria,SESPA,Alunbrig,Brigatinib,90 mg,Film-coated tablet,28,16832,,,shortage,2026-12-02T13:01:30.606183,L01ED04,196061
+BG,Bulgaria,SESPA,Alunbrig,Brigatinib,90 mg + 180 mg,Film-coated tablet,28,16976,,,shortage,2026-12-02T13:01:30.606189,L01ED04,
+BG,Bulgaria,SESPA,Cisplatin Ebewe,Cisplatin,1 mg/ml - 50 ml,Concentrate for solution for infusion,1,17026,,,shortage,2026-12-02T13:01:30.606195,L01XA01,36331
+BG,Bulgaria,SESPA,Roteas,Edoxaban,60 mg,Film-coated tablet,30,17080,,,shortage,2026-12-02T13:01:30.606201,B01AF03,128201
+BG,Bulgaria,SESPA,Refixia,Coagulation factor IX (nonacog beta pegol),500 IU,Powder and solvent for solution for injection,1,17127,,,shortage,2026-12-02T13:01:30.606207,B02BD01,
+BG,Bulgaria,SESPA,Fulvestrant Teva,Fulvestrant,250 mg/5 ml,Solution for injection in pre-filled syringe,2,17225,,,shortage,2026-12-02T13:01:30.606213,L02BA03,74934
+BG,Bulgaria,SESPA,Takhzyro,Lanadelumab,300 mg (150 mg/ml - 2 ml),Solution for injection,1,17366,,,shortage,2026-12-02T13:01:30.606219,B06AC05,219592
+BG,Bulgaria,SESPA,Strensiq,Asfotase alfa,40 mg/ml – 1.0 ml,Solution for injection,12,18059,,,shortage,2026-12-02T13:01:30.606225,A16AB13,201871
+BG,Bulgaria,SESPA,Uptravi,Selexipag,200 mcg,Film-coated tablet,60,17571,,,shortage,2026-12-02T13:01:30.606231,B01AC27,134260
+BG,Bulgaria,SESPA,Pazopanib Pharmascience,Pazopanib,200 mg,Film-coated tablet,30,58353,,,shortage,2026-12-02T13:01:30.606238,L01EX03,95265
+BG,Bulgaria,SESPA,Aspaveli,Pegcetacoplan,1080 mg (54 mg/ml-20 ml),Solution for infusion,1,57353,,,shortage,2026-12-02T13:01:30.606244,L04AJ03,222259
+BG,Bulgaria,SESPA,Abiraterone Teva,Abiraterone,500 mg,Film-coated tablet,60,59205,,,shortage,2026-12-02T13:01:30.606250,L02BX03,136913
+BG,Bulgaria,SESPA,Meropenem Enexi,Meropenem,1000 mg - 20 ml,Powder for solution for injection/infusion,10,59249,,,shortage,2026-12-02T13:01:30.606256,J01DH02,94838
+BG,Bulgaria,SESPA,Ultomiris,Ravulizumab,300 mg  (100 mg/ml - 3 ml),Concentrate for solution for infusion,1,55130,,,shortage,2026-12-02T13:01:30.606262,L04AJ02,211133
+BG,Bulgaria,SESPA,Amvuttra,Vutrisiran,25 mg (50 mg/ml - 0.5 ml),Solution for injection,1,62590,,,shortage,2026-12-02T13:01:30.606268,N07XX18,225967
+BG,Bulgaria,SESPA,Scemblix,Asciminib,20 mg,Film-coated tablet,60,60790,,,shortage,2026-12-02T13:01:30.606274,L01EA06,217972
+BG,Bulgaria,SESPA,Tamsucon-Soli,"Solifenacin,Tamsulosin",6 mg/0.4 mg,Modified-release tablet,30,64776,,,shortage,2026-12-02T13:01:30.606280,,
+BG,Bulgaria,SESPA,Veyvondi,Von Willebrand factor (vonicog alfa),1300 IU,Powder and solvent for solution for injection,1,55313,,,shortage,2026-12-02T13:01:30.606287,B02BD10,195960
+BG,Bulgaria,SESPA,Vyvgart,Efgartigimod alfa,20 mg/ml - 20 ml,Concentrate for solution for infusion,1,62632,,,shortage,2026-12-02T13:01:30.606293,L04AL01,
+BG,Bulgaria,SESPA,Azaciticon,Azacitidine,25 mg/ml (1 vial x 100 mg),Powder for suspension for injection,1,66216,,,shortage,2026-12-02T13:01:30.606299,L01BC07,88692
+BG,Bulgaria,SESPA,Nilotinib Stada,Nilotinib,200 mg,"Capsule, hard",28,65943,,,shortage,2026-12-02T13:01:30.606305,L01EA03,230723
+BG,Bulgaria,SESPA,Omeprazole Polpharma,Omeprazole,40 mg,Powder for solution for infusion,5,62799,,,shortage,2026-12-02T13:01:30.606378,A02BC01,126578
+BG,Bulgaria,SESPA,Gaxenim,Fingolimod,0.5 mg,"Capsule, hard",28,60637,,,shortage,2026-12-02T13:01:30.606386,L04AE01,100129
+BG,Bulgaria,SESPA,Cagluen,Edoxaban,30 mg,Film-coated tablet,30,67542,,,shortage,2026-12-02T13:01:30.606392,B01AF03,128198
+BG,Bulgaria,SESPA,Fluenz,"Influenza vaccine (live attenuated, nasal)",0.2 ml (dose),"Nasal spray, suspension",1,64907,,,shortage,2026-12-02T13:01:30.606398,,
+BG,Bulgaria,SESPA,Osenvelt,Denosumab,120 mg (70 mg/ml - 1.7 ml),Solution for injection,1,67619,,,shortage,2026-12-02T13:01:30.606405,M05BX04,100420
+BG,Bulgaria,SESPA,Krusaxyl,Ticagrelor,60 mg,Film-coated tablet,56,66410,,,shortage,2026-12-02T13:01:30.606411,B01AC24,130680
+BG,Bulgaria,SESPA,Kiovig,"Immunoglobulins, normal human, for intravascular adm.",100 mg/ml - 200 ml,Solution for infusion,1,1171,,,shortage,2026-12-02T13:01:30.606417,,
+BG,Bulgaria,SESPA,Alyftrek,"Deutivacaftor, Tezacaftor, Vanzacaftor",125 mg/50 mg/10 mg,Film-coated tablet,56,68611,,,shortage,2026-12-02T13:01:30.606424,,
+BG,Bulgaria,SESPA,Nilotinib Pharmascience,Nilotinib,150 mg,"Capsule, hard",112,65546,,,shortage,2026-12-02T13:01:30.606430,L01EA03,230715
+BG,Bulgaria,SESPA,Kiovig,"Immunoglobulins, normal human, for intravascular adm.",100 mg/ml - 10 ml,Solution for infusion,1,1167,,,shortage,2026-12-02T13:01:30.606436,,
+BG,Bulgaria,SESPA,Brimonidine Rompharm,Brimonidine,2 mg/ml - 5 ml,"Eye drops, solution",1,60955,,,shortage,2026-12-02T13:01:30.606442,D11AX21,
+BG,Bulgaria,SESPA,Atosiban EVER Pharma,Atosiban,6.75 mg/0.9 ml,Solution for injection,1,70768,,,shortage,2026-12-02T13:01:30.606448,G02CX01,52582
+BG,Bulgaria,SESPA,Ranexa,Ranolazine,750 mg,Prolonged-release tablet,60,15401,,,shortage,2026-12-02T13:01:30.606454,C01EB18,

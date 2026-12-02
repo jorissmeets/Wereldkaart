@@ -1,9 +1,9 @@
 {
-"generated": "2026-11-26",
+"generated": "2026-12-02",
 "source": "https://www3.sfk.nl/tekorten/?soort=totaal",
-"peildatum": "week 47 2026",
-"count": 652,
-"gekoppeld": 650,
+"peildatum": "week 48 2026",
+"count": 703,
+"gekoppeld": 701,
 "items": [
 {
 "zi": "15702944",
@@ -186,16 +186,6 @@
 "atc": "C08CA01"
 },
 {
-"zi": "15917649",
-"naam": "AMLODIPINE PCH TABLET 10MG (ALS BESILAAT)",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "123323",
-"prk_naam": "AMLODIPINE TABLET 10MG",
-"atc": "C08CA01"
-},
-{
 "zi": "15593282",
 "naam": "AMLODIPINE VIATRIS TABLET 10MG (ALS BESILAAT)",
 "status": "",
@@ -216,6 +206,26 @@
 "atc": "C09DB01"
 },
 {
+"zi": "16986458",
+"naam": "AMLODIPINE/VALSARTAN AUROBINDO TABL FILMOMH 5/80MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "123471",
+"prk_naam": "AMLODIPINE/VALSARTAN TABLET  5/ 80MG",
+"atc": "C09DB01"
+},
+{
+"zi": "16869583",
+"naam": "AMLODIPINE/VALSARTAN MYLAN TABLET FILMOMH 10/160MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "123501",
+"prk_naam": "AMLODIPINE/VALSARTAN TABLET 10/160MG",
+"atc": "C09DB01"
+},
+{
 "zi": "16869575",
 "naam": "AMLODIPINE/VALSARTAN MYLAN TABLET FILMOMH 5/160MG",
 "status": "",
@@ -226,16 +236,6 @@
 "atc": "C09DB01"
 },
 {
-"zi": "16346874",
-"naam": "AMLODIPINE/VALSARTAN SANDOZ TABL FILMOMH  5/ 80MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "123471",
-"prk_naam": "AMLODIPINE/VALSARTAN TABLET  5/ 80MG",
-"atc": "C09DB01"
-},
-{
 "zi": "16346882",
 "naam": "AMLODIPINE/VALSARTAN SANDOZ TABL FILMOMH  5/160MG",
 "status": "",
@@ -243,16 +243,6 @@
 "opmerking": "",
 "prk": "123498",
 "prk_naam": "AMLODIPINE/VALSARTAN TABLET  5/160MG",
-"atc": "C09DB01"
-},
-{
-"zi": "16346890",
-"naam": "AMLODIPINE/VALSARTAN SANDOZ TABL FILMOMH 10/160MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "123501",
-"prk_naam": "AMLODIPINE/VALSARTAN TABLET 10/160MG",
 "atc": "C09DB01"
 },
 {
@@ -326,14 +316,14 @@
 "atc": "L01XX35"
 },
 {
-"zi": "17454247",
-"naam": "ANAPEN 300 INJVLST 1MG/ML PEN 0,3ML",
+"zi": "14026295",
+"naam": "ANANDRON TABLET 150MG",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "145262",
-"prk_naam": "ADRENALINE INJVLST PEN 0,3MG=0,3ML (1MG/ML)",
-"atc": "C01CA24"
+"prk": "45063",
+"prk_naam": "NILUTAMIDE TABLET 150MG",
+"atc": "L02BB02"
 },
 {
 "zi": "16811143",
@@ -348,26 +338,6 @@
 {
 "zi": "16811135",
 "naam": "APREPITANT AUROBINDO CAPSULE 80MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "75817",
-"prk_naam": "APREPITANT CAPSULE  80MG",
-"atc": "A04AD12"
-},
-{
-"zi": "16790146",
-"naam": "APREPITANT SANDOZ CAPSULE 125MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "75825",
-"prk_naam": "APREPITANT CAPSULE 125MG",
-"atc": "A04AD12"
-},
-{
-"zi": "16790138",
-"naam": "APREPITANT SANDOZ CAPSULE 80MG",
 "status": "",
 "preferent": [],
 "opmerking": "",
@@ -434,6 +404,16 @@
 "prk": "228044",
 "prk_naam": "FONDAPARINUX INJVLST WWSP 7,5MG=0,6ML (12,5MG/ML)",
 "atc": "B01AX05"
+},
+{
+"zi": "15659666",
+"naam": "ARTELAC EDO OOGDRUPPELS 3,2MG/ML TUBE 0,6ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "221317",
+"prk_naam": "HYPROMELLOSE OOGDR  3,2MG/ML MINIM 0,6ML Z BENZ",
+"atc": "S01XA20"
 },
 {
 "zi": "17155630",
@@ -516,6 +496,16 @@
 "atc": "N06BA09"
 },
 {
+"zi": "16811682",
+"naam": "ATOMOXETINE HCL AUROBINDO CAPSULE 40MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "76732",
+"prk_naam": "ATOMOXETINE CAPSULE  40MG",
+"atc": "N06BA09"
+},
+{
 "zi": "17331544",
 "naam": "ATOMOXETINE TEVA CAPSULE 100MG",
 "status": "",
@@ -586,6 +576,16 @@
 "atc": "C10AA05"
 },
 {
+"zi": "15773345",
+"naam": "ATORVASTATINE MYLAN TABLET FILMOMHULD 20MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "98612",
+"prk_naam": "ATORVASTATINE TABLET 20MG",
+"atc": "C10AA05"
+},
+{
 "zi": "15753743",
 "naam": "ATORVASTATINE SANDOZ TABLET FILMOMHULD 20MG",
 "status": "",
@@ -603,6 +603,26 @@
 "opmerking": "Week 52",
 "prk": "69132",
 "prk_naam": "ATOVAQUON/PROGUANIL TABLET FO  62,5/25MG",
+"atc": "P01BB51"
+},
+{
+"zi": "15931714",
+"naam": "ATOVAQUON/PROGUANIL TEVA TABLET FILMOMH 250/100MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "54771",
+"prk_naam": "ATOVAQUON/PROGUANIL TABLET FO 250/100MG",
+"atc": "P01BB51"
+},
+{
+"zi": "15864138",
+"naam": "ATOVAQUON/PROGUANIL VIATRIS TABL FILMOMH 250/100MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "54771",
+"prk_naam": "ATOVAQUON/PROGUANIL TABLET FO 250/100MG",
 "atc": "P01BB51"
 },
 {
@@ -656,6 +676,16 @@
 "atc": "R01AD58"
 },
 {
+"zi": "17268389",
+"naam": "AZZAVIX TABLET MSR 1000MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "233633",
+"prk_naam": "MESALAZINE TABLET MSR 1000MG",
+"atc": "A07EC02"
+},
+{
 "zi": "17160634",
 "naam": "BACLOFEN MYLAN TABLET 10MG",
 "status": "",
@@ -674,6 +704,16 @@
 "prk": "55360",
 "prk_naam": "BARNIDIPINE CAPSULE MGA 20MG",
 "atc": "C08CA12"
+},
+{
+"zi": "15124460",
+"naam": "BECLOMETASON ALL AER CFKVR 250MCG/DO SPB 200DO+INH",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "21857",
+"prk_naam": "BECLOMETASON AEROSOL 250UG/DO 200DO INH",
+"atc": "R03BA01"
 },
 {
 "zi": "15500373",
@@ -733,6 +773,16 @@
 "opmerking": "",
 "prk": "131962",
 "prk_naam": "BRIVARACETAM TABLET  50MG",
+"atc": "N03AX23"
+},
+{
+"zi": "16230620",
+"naam": "BRIVIACT TABLET FILMOMHULD  75MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "131970",
+"prk_naam": "BRIVARACETAM TABLET  75MG",
 "atc": "N03AX23"
 },
 {
@@ -986,6 +1036,16 @@
 "atc": "H02AB01"
 },
 {
+"zi": "14558424",
+"naam": "CERAZETTE TABLET OMHULD 0,075MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "56111",
+"prk_naam": "DESOGESTREL TABLET 0,075MG",
+"atc": "G03AC09"
+},
+{
 "zi": "14965461",
 "naam": "CERTICAN TABLET 0,75MG",
 "status": "",
@@ -1086,6 +1146,16 @@
 "atc": "J01MA02"
 },
 {
+"zi": "17149525",
+"naam": "CITALOPRAM AMAROX TABLET OMHULD 10MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "61077",
+"prk_naam": "CITALOPRAM TABLET OMHULD 10MG",
+"atc": "N06AB04"
+},
+{
 "zi": "14881497",
 "naam": "CITALOPRAM MYLAN TABLET OMHULD 20MG",
 "status": "",
@@ -1150,7 +1220,7 @@
 "naam": "CLOBAZAM AUROBINDO TABLET 20MG",
 "status": "",
 "preferent": [],
-"opmerking": "Niet preferent",
+"opmerking": "Niet preferent. Beschikbaar",
 "prk": "17124",
 "prk_naam": "CLOBAZAM TABLET 20MG",
 "atc": "N05BA09"
@@ -1236,26 +1306,6 @@
 "atc": "D06BB04"
 },
 {
-"zi": "16242165",
-"naam": "COSOPT CONSERVEERMIDDELVRIJ OOGDRUPPELS FLAC 0,2ML",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "213969",
-"prk_naam": "TIMOLOL/DORZOLAMIDE OOGDR 5/20MG/ML M 0,2ML Z BENZ",
-"atc": "S01ED51"
-},
-{
-"zi": "16773306",
-"naam": "CYTOMEL TABLET 12,5MCG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "97551",
-"prk_naam": "LIOTHYRONINE TABLET 12,5UG (ALS NA-ZOUT)",
-"atc": "H03AA02"
-},
-{
 "zi": "15654974",
 "naam": "CYTOMEL TABLET 25MCG",
 "status": "",
@@ -1336,6 +1386,16 @@
 "atc": "V03AC03"
 },
 {
+"zi": "16258096",
+"naam": "DESCOVY TABLET FILMOMHULD 200/25MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "132527",
+"prk_naam": "EMTRICITABINE/TENOFOVIRALAF TABLET 200/ 25MG",
+"atc": "J05AR17"
+},
+{
 "zi": "15838862",
 "naam": "DESOGESTREL EUGIA TABLET FILMOMHULD 0,075MG",
 "status": "",
@@ -1376,16 +1436,6 @@
 "atc": "H02AB06"
 },
 {
-"zi": "14795426",
-"naam": "DIAMOX INJECTIEPOEDER FLACON 500MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "817",
-"prk_naam": "ACETAZOLAMIDE INJECTIEPOEDER 500MG FL",
-"atc": "S01EC01"
-},
-{
 "zi": "15290123",
 "naam": "DICLOABAK OOGDRUPPELS 1MG/ML FLACON 10ML",
 "status": "",
@@ -1394,6 +1444,16 @@
 "prk": "219789",
 "prk_naam": "DICLOFENAC-NATRIUM OOGDR 1MG/ML FL 10ML Z BENZ",
 "atc": "S01BC03"
+},
+{
+"zi": "17268451",
+"naam": "DIMETHYLFUMARAAT GLENMARK CAPSULE MSR 240MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "117889",
+"prk_naam": "DIMETHYLFUMARAAT CAPSULE MSR 240MG",
+"atc": "L04AX07"
 },
 {
 "zi": "16135008",
@@ -1406,14 +1466,14 @@
 "atc": "A07EC03"
 },
 {
-"zi": "17334764",
-"naam": "DOXYCYCLINE ADDIMED INJVLST 20MG/ML AMPUL 5ML",
+"zi": "17249945",
+"naam": "DOVATO TABLET FILMOMHULD",
 "status": "",
 "preferent": [],
-"opmerking": "Dit product is op dit moment uit de handel.",
-"prk": "612",
-"prk_naam": "DOXYCYCLINE INJVLST 20MG/ML AMP 5ML",
-"atc": "J01AA02"
+"opmerking": "",
+"prk": "198692",
+"prk_naam": "DOLUTEGRAVIR/LAMIVUDINE TABLET 50/300MG",
+"atc": "J05AR25"
 },
 {
 "zi": "17071917",
@@ -1444,16 +1504,6 @@
 "prk": "76902",
 "prk_naam": "DTP VACCIN (BILTHOVEN BIOLOGICALS) WWSP 1ML",
 "atc": "J07CA01"
-},
-{
-"zi": "16080092",
-"naam": "DUAKLIR GENUAIR INHPDR 340/12MCG 60DO",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "122734",
-"prk_naam": "ACLIDINIUM/FORMOTEROL INHPDR 340/12UG/DO FL 60DO",
-"atc": "R03AL05"
 },
 {
 "zi": "17388481",
@@ -1536,14 +1586,54 @@
 "atc": "N02AB03"
 },
 {
-"zi": "15868168",
-"naam": "EKLIRA GENUAIR INHALPDR 322MCG 60DO",
+"zi": "15693716",
+"naam": "ELIQUIS TABLET FILMOMHULD 2,5MG",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "104787",
-"prk_naam": "ACLIDINIUM INHALATIEPOEDER 322UG/DO FL 60DO INH",
-"atc": "R03BB05"
+"prk": "99066",
+"prk_naam": "APIXABAN TABLET 2,5MG",
+"atc": "B01AF02"
+},
+{
+"zi": "16319117",
+"naam": "ELIQUIS TABLET FILMOMHULD 2,5MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "99066",
+"prk_naam": "APIXABAN TABLET 2,5MG",
+"atc": "B01AF02"
+},
+{
+"zi": "15804038",
+"naam": "ELIQUIS TABLET FILMOMHULD 5MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "105678",
+"prk_naam": "APIXABAN TABLET 5MG",
+"atc": "B01AF02"
+},
+{
+"zi": "15804097",
+"naam": "ELIQUIS TABLET FILMOMHULD 5MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "105678",
+"prk_naam": "APIXABAN TABLET 5MG",
+"atc": "B01AF02"
+},
+{
+"zi": "16089332",
+"naam": "ELIQUIS TABLET FILMOMHULD 5MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "105678",
+"prk_naam": "APIXABAN TABLET 5MG",
+"atc": "B01AF02"
 },
 {
 "zi": "17427312",
@@ -1554,6 +1644,26 @@
 "prk": "93963",
 "prk_naam": "ELTROMBOPAG TABLET 25MG",
 "atc": "B02BX05"
+},
+{
+"zi": "17086000",
+"naam": "ELVANSE CAPSULE 40MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "213535",
+"prk_naam": "LISDEXAMFETAMINE CAPSULE 40MG",
+"atc": "N06BA12"
+},
+{
+"zi": "16815394",
+"naam": "ELVANSE CAPSULE 50MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "198404",
+"prk_naam": "LISDEXAMFETAMINE CAPSULE 50MG",
+"atc": "N06BA12"
 },
 {
 "zi": "14721902",
@@ -1616,6 +1726,26 @@
 "atc": "C09AA02"
 },
 {
+"zi": "15145247",
+"naam": "ENALAPRIL MALEAAT SANDOZ TABLET 10MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "21083",
+"prk_naam": "ENALAPRIL TABLET 10MG",
+"atc": "C09AA02"
+},
+{
+"zi": "15145255",
+"naam": "ENALAPRIL MALEAAT SANDOZ TABLET 20MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "21075",
+"prk_naam": "ENALAPRIL TABLET 20MG",
+"atc": "C09AA02"
+},
+{
 "zi": "14327112",
 "naam": "ENALAPRIL MALEAAT VIATRIS TABLET  5MG",
 "status": "",
@@ -1633,16 +1763,6 @@
 "opmerking": "",
 "prk": "23698",
 "prk_naam": "ENALAPRIL TABLET  5MG",
-"atc": "C09AA02"
-},
-{
-"zi": "14327139",
-"naam": "ENALAPRIL MALEAAT VIATRIS TABLET 20MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "21075",
-"prk_naam": "ENALAPRIL TABLET 20MG",
 "atc": "C09AA02"
 },
 {
@@ -1806,6 +1926,26 @@
 "atc": "C03DA04"
 },
 {
+"zi": "15600033",
+"naam": "EQUASYM XL CAPSULE MGA 10MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "82228",
+"prk_naam": "METHYLFENIDAAT CAPSULE MGA 10MG",
+"atc": "N06BA04"
+},
+{
+"zi": "15907295",
+"naam": "EQUASYM XL CAPSULE MGA 40MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "83062",
+"prk_naam": "METHYLFENIDAAT CAPSULE MGA 40MG",
+"atc": "N06BA04"
+},
+{
 "zi": "15324788",
 "naam": "ERYTHROCINE-ES KERSEN GRAN V SUSP 125MG/5ML",
 "status": "",
@@ -1834,6 +1974,16 @@
 "prk": "85081",
 "prk_naam": "ESCITALOPRAM TABLET 15MG",
 "atc": "N06AB10"
+},
+{
+"zi": "13674811",
+"naam": "ESKAZOLE TABLET 400MG",
+"status": "",
+"preferent": [],
+"opmerking": "beperkt beschikbaar",
+"prk": "35300",
+"prk_naam": "ALBENDAZOL TABLET 400MG",
+"atc": "P02CA03"
 },
 {
 "zi": "16193415",
@@ -1953,16 +2103,6 @@
 "opmerking": "",
 "prk": "226238",
 "prk_naam": "ESTRADIOL PLEISTER 100UG/24UUR",
-"atc": "G03CA03"
-},
-{
-"zi": "15195503",
-"naam": "ESTRADIOL SANDOZ TABLET 2MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "30325",
-"prk_naam": "ESTRADIOL TABLET 2MG",
 "atc": "G03CA03"
 },
 {
@@ -2166,6 +2306,16 @@
 "atc": "N02AB03"
 },
 {
+"zi": "13930443",
+"naam": "FEVARIN TABLET  50MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "42013",
+"prk_naam": "FLUVOXAMINE TABLET   50MG",
+"atc": "N06AB08"
+},
+{
 "zi": "17150132",
 "naam": "FEXOFENADINE HCL AMAROX TABLET OMHULD 120MG",
 "status": "",
@@ -2193,6 +2343,16 @@
 "opmerking": "",
 "prk": "48739",
 "prk_naam": "FEXOFENADINE TABLET OMHULD 120MG",
+"atc": "R06AX26"
+},
+{
+"zi": "17333296",
+"naam": "FEXOFENADINE HCL AUROBINDO TABLET OMHULD 180MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "48747",
+"prk_naam": "FEXOFENADINE TABLET OMHULD 180MG",
 "atc": "R06AX26"
 },
 {
@@ -2267,6 +2427,16 @@
 },
 {
 "zi": "14832372",
+"naam": "FLECAINIDEACETAAT MYLAN TABLET  50MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "38253",
+"prk_naam": "FLECAINIDE TABLET  50MG",
+"atc": "C01BC04"
+},
+{
+"zi": "15450805",
 "naam": "FLECAINIDEACETAAT MYLAN TABLET  50MG",
 "status": "",
 "preferent": [],
@@ -2386,6 +2556,16 @@
 "atc": "B03BB01"
 },
 {
+"zi": "16592034",
+"naam": "FOSINOPRILNATRIUM AUROBINDO TABLET 10MG",
+"status": "",
+"preferent": [],
+"opmerking": "Is GDS verpakking. Niet preferent. 16307690 is pref. en beschikbaar",
+"prk": "39551",
+"prk_naam": "FOSINOPRIL TABLET 10MG",
+"atc": "C09AA09"
+},
+{
 "zi": "15046222",
 "naam": "FOSINOPRILNATRIUM MYLAN TABLET 10MG",
 "status": "",
@@ -2406,14 +2586,24 @@
 "atc": "C09AA09"
 },
 {
-"zi": "15132951",
-"naam": "FOSRENOL KAUWTABLET  500MG",
+"zi": "14074028",
+"naam": "FRAGMIN   7500 INJVLST 25.000IE/ML WWSP 0,3ML",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "80136",
-"prk_naam": "LANTHAANCARBONAAT KAUWTABLET  500MG",
-"atc": "V03AE03"
+"prk": "47309",
+"prk_naam": "DALTEPARINE INJV WWSP  7500IE=0,3ML (25.000IE/ML)",
+"atc": "B01AB04"
+},
+{
+"zi": "14161494",
+"naam": "FRAGMIN  12500 INJVLST 25.000IE/ML WWSP 0,5ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "49182",
+"prk_naam": "DALTEPARINE INJV WWSP 12500IE=0,5ML (25.000IE/ML)",
+"atc": "B01AB04"
 },
 {
 "zi": "14161524",
@@ -2424,6 +2614,26 @@
 "prk": "49204",
 "prk_naam": "DALTEPARINE INJV WWSP 15000IE=0,6ML (25.000IE/ML)",
 "atc": "B01AB04"
+},
+{
+"zi": "16060709",
+"naam": "FRAXIPARINE INJVLST 7600IE/0,8ML (9500IE/ML) WWSP",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "38423",
+"prk_naam": "NADROPARINE INJVL WWSP  7600IE=0,8ML (9500IE/ML)",
+"atc": "B01AB06"
+},
+{
+"zi": "15982483",
+"naam": "FUCITHALMIC OOGGEL TUBE 5G",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "227196",
+"prk_naam": "FUSIDINEZUUR OOGGEL 10MG/G TUBE 5G BENZALKONIUM",
+"atc": "S01AA13"
 },
 {
 "zi": "16953177",
@@ -2486,11 +2696,11 @@
 "atc": "N02BF01"
 },
 {
-"zi": "17150205",
-"naam": "GABAPENTINE AMAROX CAPSULE 100MG",
+"zi": "16673662",
+"naam": "GABAPENTINE ACCORD CAPSULE 100MG",
 "status": "",
 "preferent": [],
-"opmerking": "Beschikbaar",
+"opmerking": "",
 "prk": "52817",
 "prk_naam": "GABAPENTINE CAPSULE 100MG",
 "atc": "N02BF01"
@@ -2526,9 +2736,9 @@
 "atc": "N02BF01"
 },
 {
-"zi": "15044831",
-"naam": "GABAPENTINE TEVA CAPSULE 100MG",
-"status": "V",
+"zi": "15822583",
+"naam": "GABAPENTINE MYLAN CAPSULE 100MG",
+"status": "",
 "preferent": [],
 "opmerking": "",
 "prk": "52817",
@@ -2584,6 +2794,16 @@
 "prk": "95478",
 "prk_naam": "GEMCITABINE INFOPL CONC  40MG/ML FL  5ML",
 "atc": "L01BC05"
+},
+{
+"zi": "14029758",
+"naam": "GENTAMICINE CF INJVLST 10MG/ML AMPUL   2ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "1074",
+"prk_naam": "GENTAMICINE INJVLST 10MG/ML AMP 2ML",
+"atc": "J01GB03"
 },
 {
 "zi": "14029782",
@@ -2664,6 +2884,16 @@
 "prk": "44466",
 "prk_naam": "GLIMEPIRIDE TABLET 4MG",
 "atc": "A10BB12"
+},
+{
+"zi": "17099641",
+"naam": "GONASI INJPDR FL 5000IE + SOLV 1ML WWSP",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "6963",
+"prk_naam": "CHORIONGONADOTROFINE INJECTIEPOEDER  5000IE FL",
+"atc": "G03GA01"
 },
 {
 "zi": "15134512",
@@ -2756,6 +2986,16 @@
 "atc": "A10AB04"
 },
 {
+"zi": "14125226",
+"naam": "HUMALOG INJVLST 100E/ML PATROON   3ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "65846",
+"prk_naam": "INSULINE LISPRO 100E/ML INJVLST PATR 3ML",
+"atc": "A10AB04"
+},
+{
 "zi": "15838579",
 "naam": "HYDROCHLOORTHIAZIDE MYLAN TABLET 12,5MG",
 "status": "",
@@ -2836,6 +3076,16 @@
 "atc": "S01XA18"
 },
 {
+"zi": "14266377",
+"naam": "IMPLANON NXT IMPLANTAAT IN APPLICATOR 68MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "52353",
+"prk_naam": "ETONOGESTREL IMPLANTAAT 68MG APPL",
+"atc": "G03AC08"
+},
+{
 "zi": "14009331",
 "naam": "INDOMETACINE CF ZETPIL  50MG",
 "status": "",
@@ -2866,13 +3116,13 @@
 "atc": "B05BB01"
 },
 {
-"zi": "14316900",
-"naam": "INFVLST NACL 9MG/ML ZAK  500ML ECOBAG",
+"zi": "14319314",
+"naam": "INFVLST NACL 9MG/ML ZAK   50ML ECOBAG",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "23353",
-"prk_naam": "NATRIUMCHLORIDE INFVLST   9MG/ML(0,9%) ZAK  500ML",
+"prk": "29718",
+"prk_naam": "NATRIUMCHLORIDE INFVLST   9MG/ML(0,9%) ZAK   50ML",
 "atc": "B05BB01"
 },
 {
@@ -2904,26 +3154,6 @@
 "prk": "65846",
 "prk_naam": "INSULINE LISPRO 100E/ML INJVLST PATR 3ML",
 "atc": "A10AB04"
-},
-{
-"zi": "16288963",
-"naam": "INTUNIV TABLET MVA 3MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "135356",
-"prk_naam": "GUANFACINE TABLET MGA 3MG",
-"atc": "C02AC02"
-},
-{
-"zi": "16288971",
-"naam": "INTUNIV TABLET MVA 4MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "135364",
-"prk_naam": "GUANFACINE TABLET MGA 4MG",
-"atc": "C02AC02"
 },
 {
 "zi": "13968904",
@@ -2976,6 +3206,16 @@
 "atc": "C09DA04"
 },
 {
+"zi": "14738570",
+"naam": "ISOTRETINOINE AUROBINDO CAPSULE 10MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "69493",
+"prk_naam": "ISOTRETINOINE CAPSULE ZACHT 10MG",
+"atc": "D10BA01"
+},
+{
 "zi": "17349826",
 "naam": "ISOTRETINOINE SUN CAPSULE 20MG",
 "status": "",
@@ -3006,6 +3246,16 @@
 "atc": "J02AC02"
 },
 {
+"zi": "16367391",
+"naam": "IXIARO INJSUSP 12AU/ML WWSP 0,5ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "139718",
+"prk_naam": "JAPANSE-ENCEFALITISVAC INJ WSP 6AU=0,5ML (12AU/ML)",
+"atc": "J07BA02"
+},
+{
 "zi": "15943305",
 "naam": "KENACORT A 40 INJECTIESUSPENSIE 40MG/ML FLACON 1ML",
 "status": "",
@@ -3014,6 +3264,16 @@
 "prk": "107085",
 "prk_naam": "TRIAMCINOLONACETONIDE INJSUSP 40MG/ML FL 1ML (PAR)",
 "atc": "H02AB08"
+},
+{
+"zi": "14626527",
+"naam": "KEPPRA TABLET FILMOMHULD  500MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "58394",
+"prk_naam": "LEVETIRACETAM TABLET FO  500MG",
+"atc": "N03AX14"
 },
 {
 "zi": "14626535",
@@ -3086,6 +3346,26 @@
 "atc": "N03AX18"
 },
 {
+"zi": "16601874",
+"naam": "LAMOTRIGINE AUROBINDO DISPERGEERBAAR TABLET  25MG",
+"status": "",
+"preferent": [],
+"opmerking": "Is GDS verpakking. Niet pref. 16117980 is pref. en beschikbaar",
+"prk": "76120",
+"prk_naam": "LAMOTRIGINE DISPERTABLET  25MG",
+"atc": "N03AX09"
+},
+{
+"zi": "17194601",
+"naam": "LAMOTRIGINE MYLAN DISPERS TABLET  25MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "76120",
+"prk_naam": "LAMOTRIGINE DISPERTABLET  25MG",
+"atc": "N03AX09"
+},
+{
 "zi": "17010187",
 "naam": "LANTHAAN VIATRIS KAUWTABLET 1000MG",
 "status": "",
@@ -3136,6 +3416,16 @@
 "atc": "L04AK01"
 },
 {
+"zi": "17075777",
+"naam": "LENALIDOMIDE SANDOZ CAPSULE 15MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "83925",
+"prk_naam": "LENALIDOMIDE CAPSULE 15MG",
+"atc": "L04AX04"
+},
+{
 "zi": "17332184",
 "naam": "LERCANIDIPINE HCL AMAROX TABLET FILMOMHULD 10MG",
 "status": "",
@@ -3144,6 +3434,26 @@
 "prk": "48100",
 "prk_naam": "LERCANIDIPINE TABLET OMHULD 10MG",
 "atc": "C08CA13"
+},
+{
+"zi": "14941260",
+"naam": "LEVEMIR PENFILL INJ 100E/ML PATROON 3ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "75159",
+"prk_naam": "INSULINE DETEMIR INJVLST 100E/ML PATR 3ML",
+"atc": "A10AE05"
+},
+{
+"zi": "15742083",
+"naam": "LEVETIRACETAM ACCORD TABLET FILMOMHULD  250MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "58386",
+"prk_naam": "LEVETIRACETAM TABLET FO  250MG",
+"atc": "N03AX14"
 },
 {
 "zi": "17091330",
@@ -3163,16 +3473,6 @@
 "opmerking": "",
 "prk": "86703",
 "prk_naam": "LEVODOPA/CARBIDOPA/ENTACAPON TABLET 200/50/200MG",
-"atc": "N04BA03"
-},
-{
-"zi": "16052846",
-"naam": "LEVODOPA/CARBIDOPA/ENTACAP TEV T F 100/25/200MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "72699",
-"prk_naam": "LEVODOPA/CARBIDOPA/ENTACAPON TABLET 100/25/200MG",
 "atc": "N04BA03"
 },
 {
@@ -3196,14 +3496,14 @@
 "atc": "N04BA03"
 },
 {
-"zi": "15683176",
-"naam": "LEVOFLOXACINE SANDOZ TABLET FILMOMHULD 500MG",
+"zi": "16194020",
+"naam": "LEVOTHYROXINENATRIUM TEVA TABLET  50MCG",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "48763",
-"prk_naam": "LEVOFLOXACINE TABLET OMHULD 500MG",
-"atc": "J01MA12"
+"prk": "15784",
+"prk_naam": "LEVOTHYROXINE TABLET  50UG (NATRIUM)",
+"atc": "H03AA01"
 },
 {
 "zi": "16220315",
@@ -3223,16 +3523,6 @@
 "opmerking": "",
 "prk": "98604",
 "prk_naam": "ATORVASTATINE TABLET 10MG",
-"atc": "C10AA05"
-},
-{
-"zi": "14857049",
-"naam": "LIPITOR TABLET OMHULD 40MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "98620",
-"prk_naam": "ATORVASTATINE TABLET 40MG",
 "atc": "C10AA05"
 },
 {
@@ -3286,7 +3576,47 @@
 "atc": "C09AA03"
 },
 {
+"zi": "16164482",
+"naam": "LIXIANA TABLET FILMOMHULD 15MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "128171",
+"prk_naam": "EDOXABAN TABLET 15MG",
+"atc": "B01AF03"
+},
+{
+"zi": "16164490",
+"naam": "LIXIANA TABLET FILMOMHULD 30MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "128198",
+"prk_naam": "EDOXABAN TABLET 30MG",
+"atc": "B01AF03"
+},
+{
 "zi": "16164504",
+"naam": "LIXIANA TABLET FILMOMHULD 30MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "128198",
+"prk_naam": "EDOXABAN TABLET 30MG",
+"atc": "B01AF03"
+},
+{
+"zi": "16164598",
+"naam": "LIXIANA TABLET FILMOMHULD 30MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "128198",
+"prk_naam": "EDOXABAN TABLET 30MG",
+"atc": "B01AF03"
+},
+{
+"zi": "17379733",
 "naam": "LIXIANA TABLET FILMOMHULD 30MG",
 "status": "",
 "preferent": [],
@@ -3336,16 +3666,6 @@
 "atc": "C02DC01"
 },
 {
-"zi": "17035287",
-"naam": "LORAZEPAM PROLEPHA TABLET 2,5MG",
-"status": "",
-"preferent": [],
-"opmerking": "Beschikbaar",
-"prk": "7587",
-"prk_naam": "LORAZEPAM TABLET 2,5MG",
-"atc": "N05BA06"
-},
-{
 "zi": "13868802",
 "naam": "LOSFERRON BRUISTABLET 695MG",
 "status": "",
@@ -3376,14 +3696,24 @@
 "atc": "N02BF02"
 },
 {
-"zi": "13939882",
-"naam": "MAGNESIUMHYDROXIDE TEVA KAUWTABLET 724MG",
+"zi": "16899873",
+"naam": "LYUMJEV KWIKPEN INJVLST 100E/ML PEN 3ML",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "42234",
-"prk_naam": "MAGNESIUMHYDROXIDE KAUWTABLET 724MG",
-"atc": "A02AA04"
+"prk": "121363",
+"prk_naam": "INSULINE LISPRO 100E/ML INJVLST PEN 300E=3ML",
+"atc": "A10AB04"
+},
+{
+"zi": "14571536",
+"naam": "MALARONE TABLET FILMOMHULD",
+"status": "",
+"preferent": [],
+"opmerking": "beperkt beschikbaar",
+"prk": "54771",
+"prk_naam": "ATOVAQUON/PROGUANIL TABLET FO 250/100MG",
+"atc": "P01BB51"
 },
 {
 "zi": "17372453",
@@ -3394,6 +3724,16 @@
 "prk": "85413",
 "prk_naam": "MARAVIROC TABLET 150MG",
 "atc": "J05AX09"
+},
+{
+"zi": "15660524",
+"naam": "MEDIKINET CR CAPSULE MGA  5MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "88374",
+"prk_naam": "METHYLFENIDAAT CAPSULE MGA  5MG",
+"atc": "N06BA04"
 },
 {
 "zi": "15994171",
@@ -3504,6 +3844,36 @@
 "prk": "221600",
 "prk_naam": "FENYLEFRINE OOGDR  25MG/ML MINIM 0,5ML ZONDER BENZ",
 "atc": "S01FB01"
+},
+{
+"zi": "14645483",
+"naam": "MINRIN TABLET 0,2MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "27642",
+"prk_naam": "DESMOPRESSINE TABLET 0,2MG",
+"atc": "H01BA02"
+},
+{
+"zi": "14045419",
+"naam": "MIRENA I.U.D.",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "223980",
+"prk_naam": "LEVONORGESTREL IUD (MIRENA) 52MG",
+"atc": "G02BA03"
+},
+{
+"zi": "17328314",
+"naam": "MIRTAZAPINE TEVA TABLET 30MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "39721",
+"prk_naam": "MIRTAZAPINE TABLET 30MG",
+"atc": "N06AX11"
 },
 {
 "zi": "15196798",
@@ -3750,7 +4120,7 @@
 "naam": "NATRIUMVALPROAAT AUROBINDO CHRONO TABLET MVA 300MG",
 "status": "",
 "preferent": [],
-"opmerking": "",
+"opmerking": "Niet preferent",
 "prk": "29882",
 "prk_naam": "VALPROINEZUUR TABLET MGA 300MG (ZUUR+NA-ZOUT)",
 "atc": "N03AG01"
@@ -3793,6 +4163,16 @@
 "opmerking": "",
 "prk": "230162",
 "prk_naam": "ROTIGOTINE PLEISTER 1MG/24UUR",
+"atc": "N04BC09"
+},
+{
+"zi": "15347877",
+"naam": "NEUPRO PLEISTER 2MG/24UUR",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "230189",
+"prk_naam": "ROTIGOTINE PLEISTER 2MG/24UUR",
 "atc": "N04BC09"
 },
 {
@@ -3853,6 +4233,16 @@
 "opmerking": "",
 "prk": "57851",
 "prk_naam": "ESOMEPRAZOL TABLET MSR 20MG",
+"atc": "A02BC05"
+},
+{
+"zi": "14611163",
+"naam": "NEXIUM TABLET MSR 40MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "57878",
+"prk_naam": "ESOMEPRAZOL TABLET MSR 40MG",
 "atc": "A02BC05"
 },
 {
@@ -3996,6 +4386,16 @@
 "atc": "C10BA10"
 },
 {
+"zi": "13231103",
+"naam": "NYSTATINE LABAZ SUSPENSIE 100.000E/ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "6629",
+"prk_naam": "NYSTATINE SUSP ORAAL 100.000E/ML",
+"atc": "A07AA02"
+},
+{
 "zi": "16786300",
 "naam": "OCTREOTIDE DEPOT TEVA INJPDR FL 10MG + SOLV 2ML",
 "status": "",
@@ -4036,14 +4436,14 @@
 "atc": "H01CB02"
 },
 {
-"zi": "14780062",
-"naam": "OFLOXACINE PCH TABLET FILMOMHULD 400MG",
+"zi": "16279840",
+"naam": "ODEFSEY TABLET FILMOMHULD",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "67105",
-"prk_naam": "OFLOXACINE TABLET FO 400MG",
-"atc": "J01MA01"
+"prk": "134694",
+"prk_naam": "EMTRICITABINE/RILPI/TENOFOVIRALAF TAB 200/25/25MG",
+"atc": "J05AR19"
 },
 {
 "zi": "15827739",
@@ -4196,6 +4596,16 @@
 "atc": "N05AH03"
 },
 {
+"zi": "16350839",
+"naam": "OLMESARTANMEDOXOMIL GLENMARK TABLET FILMOMH 40MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "70211",
+"prk_naam": "OLMESARTAN TABLET FO 40MG",
+"atc": "C09CA08"
+},
+{
 "zi": "16994361",
 "naam": "OLMESARTANMEDOXOMIL/AMLOD/HCT ACC T F 40/10/12,5MG",
 "status": "",
@@ -4223,16 +4633,6 @@
 "opmerking": "",
 "prk": "123722",
 "prk_naam": "OLMESARTAN/AMLODIPINE TABLET 20/5MG",
-"atc": "C09DB02"
-},
-{
-"zi": "16735900",
-"naam": "OLMESARTANMEDOXOMIL/AMLODIPINE ACC TAB FO 40/5MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "123730",
-"prk_naam": "OLMESARTAN/AMLODIPINE TABLET 40/ 5MG",
 "atc": "C09DB02"
 },
 {
@@ -4336,6 +4736,16 @@
 "atc": "N05BA04"
 },
 {
+"zi": "13920782",
+"naam": "OXAZEPAM TEVA TABLET 10MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "353",
+"prk_naam": "OXAZEPAM TABLET 10MG",
+"atc": "N05BA04"
+},
+{
 "zi": "14929589",
 "naam": "OXYBUTYNINE HCL MYLAN TABLET 5MG",
 "status": "",
@@ -4364,6 +4774,16 @@
 "prk": "40118",
 "prk_naam": "OXYBUTYNINE TABLET 2,5MG",
 "atc": "G04BD04"
+},
+{
+"zi": "17504635",
+"naam": "OXYCODON HCL G.L. PHARMA DRANK 10MG/ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "70726",
+"prk_naam": "OXYCODON DRANK 10MG/ML",
+"atc": "N02AA05"
 },
 {
 "zi": "16789857",
@@ -4486,16 +4906,6 @@
 "atc": "A02BC02"
 },
 {
-"zi": "15627306",
-"naam": "PARACETAMOL MYLAN TABLET 1000MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "81442",
-"prk_naam": "PARACETAMOL TABLET 1000MG",
-"atc": "N02BE01"
-},
-{
 "zi": "16779657",
 "naam": "PARACETAMOL SANIAS TABLET 1000MG",
 "status": "",
@@ -4504,16 +4914,6 @@
 "prk": "81442",
 "prk_naam": "PARACETAMOL TABLET 1000MG",
 "atc": "N02BE01"
-},
-{
-"zi": "13718304",
-"naam": "PENTACARINAT POEDER VOOR VERNEVELOPL FLACON 300MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "35866",
-"prk_naam": "PENTAMIDINE PDR V VERNEVELV 300MG FL",
-"atc": "P01CX01"
 },
 {
 "zi": "14207044",
@@ -4538,16 +4938,6 @@
 {
 "zi": "16188578",
 "naam": "PERINDOPRIL TERT-BUTYL/INDAPAMIDE GLEN T 4/1,25MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "60577",
-"prk_naam": "PERINDOPRIL/INDAPAMIDE TABLET  4/1,25MG (ERBUMINE)",
-"atc": "C09BA04"
-},
-{
-"zi": "15538362",
-"naam": "PERINDOPRIL TERT-BUTYL/INDAPAMIDE VIA TAB 4/1,25MG",
 "status": "",
 "preferent": [],
 "opmerking": "",
@@ -4604,16 +4994,6 @@
 "prk": "84255",
 "prk_naam": "PIOGLITAZON TABLET 45MG",
 "atc": "A10BG03"
-},
-{
-"zi": "16613783",
-"naam": "PLENADREN TABLET MGA 20MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "149969",
-"prk_naam": "HYDROCORTISON TABLET MGA 20MG",
-"atc": "H02AB09"
 },
 {
 "zi": "16613767",
@@ -4763,16 +5143,6 @@
 "atc": "R06AD02"
 },
 {
-"zi": "15261409",
-"naam": "PROPOFOL FRESEN MCT/LCT INJ EMULS 20MG/ML FL  50ML",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "81299",
-"prk_naam": "PROPOFOL INJ.EMULSIE 20MG/ML FL 50ML MCT/LCT",
-"atc": "N01AX10"
-},
-{
 "zi": "14813335",
 "naam": "PROTOPIC ZALF 1MG/G",
 "status": "",
@@ -4893,6 +5263,16 @@
 "atc": "R03BA01"
 },
 {
+"zi": "14808501",
+"naam": "RAPAMUNE TABLET FILMOMHULD 2MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "68802",
+"prk_naam": "SIROLIMUS TABLET FO 2MG",
+"atc": "L04AH01"
+},
+{
 "zi": "15521761",
 "naam": "RAPYDAN MEDICINALE PLEISTER 70MG/70MG",
 "status": "",
@@ -4921,6 +5301,16 @@
 "prk": "80551",
 "prk_naam": "ROPINIROL TABLET OMHULD 0,25MG PARKINSON",
 "atc": "N04BC04"
+},
+{
+"zi": "14052946",
+"naam": "RIFADIN CAPSULE 150MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "264",
+"prk_naam": "RIFAMPICINE CAPSULE 150MG",
+"atc": "J04AB02"
 },
 {
 "zi": "14818825",
@@ -5023,6 +5413,26 @@
 "atc": "B01AF01"
 },
 {
+"zi": "17448255",
+"naam": "RIVAROXABAN AMAROX TABLET FILMOMHULD 20MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "100153",
+"prk_naam": "RIVAROXABAN TABLET 20MG",
+"atc": "B01AF01"
+},
+{
+"zi": "17144264",
+"naam": "RIVAROXABAN VIATRIS TABLET FILMOMHULD 15MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "100145",
+"prk_naam": "RIVAROXABAN TABLET 15MG",
+"atc": "B01AF01"
+},
+{
 "zi": "17218691",
 "naam": "RIVAROXABAN VIATRIS TABLET FILMOMHULD 2,5MG",
 "status": "",
@@ -5030,16 +5440,6 @@
 "opmerking": "",
 "prk": "117250",
 "prk_naam": "RIVAROXABAN TABLET  2,5MG",
-"atc": "B01AF01"
-},
-{
-"zi": "17144280",
-"naam": "RIVAROXABAN VIATRIS TABLET FILMOMHULD 20MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "100153",
-"prk_naam": "RIVAROXABAN TABLET 20MG",
 "atc": "B01AF01"
 },
 {
@@ -5090,16 +5490,6 @@
 "opmerking": "",
 "prk": "50180",
 "prk_naam": "RIVASTIGMINE CAPSULE 4,5MG",
-"atc": "N06DA03"
-},
-{
-"zi": "17075106",
-"naam": "RIVASTIGMINE TEVA PLEISTER TRANSDERM 13,3MG/24UUR",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "228680",
-"prk_naam": "RIVASTIGMINE PLEISTER 13,3MG/24 UUR",
 "atc": "N06DA03"
 },
 {
@@ -5173,16 +5563,6 @@
 "atc": "N04BC04"
 },
 {
-"zi": "15625419",
-"naam": "ROPINIROL GLENMARK TABLET FILMOMHULD 0,5MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "51217",
-"prk_naam": "ROPINIROL TABLET OMHULD 0,5MG PARKINSON/RESTLESS L",
-"atc": "N04BC04"
-},
-{
 "zi": "15485528",
 "naam": "ROPINIROL PCH TABLET FILMOMHULD 0,25MG",
 "status": "",
@@ -5190,6 +5570,16 @@
 "opmerking": "",
 "prk": "48186",
 "prk_naam": "ROPINIROL TABLET OMHULD 0,25MG PARKINSON/RESTLESSL",
+"atc": "N04BC04"
+},
+{
+"zi": "16405129",
+"naam": "ROPINIROL VIATRIS RETARD TABLET MVA 2MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "85626",
+"prk_naam": "ROPINIROL TABLET MGA 2MG",
 "atc": "N04BC04"
 },
 {
@@ -5237,7 +5627,7 @@
 "naam": "ROSUVASTATINE AUROBINDO TABLET FILMOMHULD 20MG",
 "status": "",
 "preferent": [],
-"opmerking": "Is GDS verp. Niet pref. 16604792 is preferent en beschikbaar",
+"opmerking": "Is GDS verp. Niet pref.  Beschikbaar. 16604792 is preferent en beschik",
 "prk": "201057",
 "prk_naam": "ROSUVASTATINE TABLET 20MG",
 "atc": "C10AA07"
@@ -5273,7 +5663,7 @@
 "atc": "C10AA07"
 },
 {
-"zi": "17462274",
+"zi": "16376064",
 "naam": "ROSUVASTATINE TEVA TABLET FILMOMHULD 20MG",
 "status": "",
 "preferent": [],
@@ -5343,6 +5733,16 @@
 "atc": "N04BC09"
 },
 {
+"zi": "16727444",
+"naam": "SAFLUTAN OOGDRUPPELS 15MCG/ML FLACON 3ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "212164",
+"prk_naam": "TAFLUPROST OOGDR 15UG/ML FL 3ML ZONDER BENZALK",
+"atc": "S01EE05"
+},
+{
 "zi": "15563332",
 "naam": "SALOFALK TABLET MSR 500MG",
 "status": "",
@@ -5363,6 +5763,16 @@
 "atc": "L02AE04"
 },
 {
+"zi": "14127571",
+"naam": "SANDOSTATINE LAR INJPDR FL 30MG + SOLV 2ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "70467",
+"prk_naam": "OCTREOTIDE PDR V INJSUSP 30MG FL TOEB",
+"atc": "H01CB02"
+},
+{
 "zi": "17215315",
 "naam": "SAPROPTERINE DIPHARMA TABLET OPLOSBAAR 100MG",
 "status": "",
@@ -5371,6 +5781,16 @@
 "prk": "89508",
 "prk_naam": "SAPROPTERINE TABLET OPLOS 100MG",
 "atc": "A16AX07"
+},
+{
+"zi": "16952952",
+"naam": "SEPTANEST SP INJVLST PATROON 1,7ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "145351",
+"prk_naam": "ARTICAINE/ADRENALINE INJV 40/0,01MG/ML PATR 1,7ML",
+"atc": "N01BB58"
 },
 {
 "zi": "14303892",
@@ -5400,16 +5820,6 @@
 "opmerking": "Week 52",
 "prk": "106712",
 "prk_naam": "SERTRALINE TABLET  25MG",
-"atc": "N06AB06"
-},
-{
-"zi": "17153859",
-"naam": "SERTRALINE AUROBINDO TABLET FILMOMHULD 100MG",
-"status": "",
-"preferent": [],
-"opmerking": "Is GDS verp. Niet pref. 17156963 is preferent en beschikbaar",
-"prk": "39411",
-"prk_naam": "SERTRALINE TABLET 100MG",
 "atc": "N06AB06"
 },
 {
@@ -5453,6 +5863,16 @@
 "atc": "C10AA01"
 },
 {
+"zi": "16238621",
+"naam": "SIMVASTATINE AUROBINDO TABLET FILMOMHULD 80MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "76368",
+"prk_naam": "SIMVASTATINE TABLET FO 80MG",
+"atc": "C10AA01"
+},
+{
 "zi": "15858944",
 "naam": "SIMVASTATINE TEVA TABLET FILMOMHULD 10MG",
 "status": "",
@@ -5483,6 +5903,26 @@
 "atc": "C10AA01"
 },
 {
+"zi": "15864111",
+"naam": "SIMVASTATINE TEVA TABLET FILMOMHULD 40MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "67822",
+"prk_naam": "SIMVASTATINE TABLET FO 40MG",
+"atc": "C10AA01"
+},
+{
+"zi": "15429970",
+"naam": "SIMVASTATINE VIATRIS TABLET FILMOMHULD 20MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "67814",
+"prk_naam": "SIMVASTATINE TABLET FO 20MG",
+"atc": "C10AA01"
+},
+{
 "zi": "16085582",
 "naam": "SIROCTID INJVLST 0,05MG/ML WWSP 1ML",
 "status": "",
@@ -5500,6 +5940,16 @@
 "opmerking": "",
 "prk": "122904",
 "prk_naam": "OCTREOTIDE INJVLST WWSP 100UG=1ML (100UG/ML)",
+"atc": "H01CB02"
+},
+{
+"zi": "16085604",
+"naam": "SIROCTID INJVLST 0,5MG/ML WWSP 1ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "122912",
+"prk_naam": "OCTREOTIDE INJVLST WWSP 500UG=1ML (500UG/ML)",
 "atc": "H01CB02"
 },
 {
@@ -5663,6 +6113,16 @@
 "atc": "D11AH01"
 },
 {
+"zi": "16580761",
+"naam": "TALMANCO TABLET FILMOMHULD 20MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "68241",
+"prk_naam": "TADALAFIL TABLET FO 20MG",
+"atc": "G04BE08"
+},
+{
 "zi": "15989828",
 "naam": "TAMOXIFEN MYLAN TABLET 20MG",
 "status": "",
@@ -5708,6 +6168,16 @@
 "status": "",
 "preferent": [],
 "opmerking": "Beschikbaar"
+},
+{
+"zi": "17386985",
+"naam": "TEICOPLANINE SEACROSS INJ/INFPDR FLACON 200MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "31895",
+"prk_naam": "TEICOPLANINE INJECTIEPOEDER 200MG FL",
+"atc": "J01XA02"
 },
 {
 "zi": "17220114",
@@ -5800,6 +6270,16 @@
 "atc": "C09DA07"
 },
 {
+"zi": "16922689",
+"naam": "TENOFOVIRDISOPROXIL AMAROX TABLET FILMOMH 245MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "146633",
+"prk_naam": "TENOFOVIR DISOPROXIL TABLET 245MG",
+"atc": "J05AF07"
+},
+{
 "zi": "16345312",
 "naam": "TENOFOVIRDISOPROXIL TEVA TABLET FILMOMHULD 245MG",
 "status": "",
@@ -5818,6 +6298,16 @@
 "prk": "214604",
 "prk_naam": "DEXAMFETAMINE TABLET 20MG",
 "atc": "N06BA02"
+},
+{
+"zi": "17249813",
+"naam": "TESTOSTERON XIROMED INJVLST 250MG/ML FLACON 4ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "114359",
+"prk_naam": "TESTOSTERON INJVLST 250MG/ML (UNDECANOAAT) FL 4ML",
+"atc": "G03BA03"
 },
 {
 "zi": "17381738",
@@ -5844,7 +6334,17 @@
 "naam": "TOLBUTAMIDE AUROBINDO TABLET  500MG",
 "status": "",
 "preferent": [],
-"opmerking": "Beschikbaar",
+"opmerking": "",
+"prk": "18570",
+"prk_naam": "TOLBUTAMIDE TABLET  500MG",
+"atc": "A10BB03"
+},
+{
+"zi": "14127245",
+"naam": "TOLBUTAMIDE CF TABLET  500MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
 "prk": "18570",
 "prk_naam": "TOLBUTAMIDE TABLET  500MG",
 "atc": "A10BB03"
@@ -5910,24 +6410,14 @@
 "atc": "G04BD07"
 },
 {
-"zi": "15508692",
-"naam": "TOPIRAMAAT SANDOZ TABLET FILMOMHULD 100MG",
+"zi": "15269914",
+"naam": "TOSTRAN GEL 20MG/G",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "45764",
-"prk_naam": "TOPIRAMAAT TABLET OMHULD 100MG",
-"atc": "N03AX11"
-},
-{
-"zi": "15642224",
-"naam": "TRAFLOXAL EDO OOGDRUPPELS 3MG/ML TUBE 0,5ML",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "220574",
-"prk_naam": "OFLOXACINE OOGDR 3MG/ML MINIM  0,5ML Z BENZ",
-"atc": "S01AE01"
+"prk": "83321",
+"prk_naam": "TESTOSTERON GEL 20MG/G POMP 0,5G(10MG TEST)/DOSIS",
+"atc": "G03BA03"
 },
 {
 "zi": "16856074",
@@ -5958,6 +6448,16 @@
 "prk": "35203",
 "prk_naam": "TRAMADOL INJVLST 50MG/ML AMP 2ML",
 "atc": "N02AX02"
+},
+{
+"zi": "15758222",
+"naam": "TRANDATE INJVLST 5MG/ML AMPUL 20ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "15024",
+"prk_naam": "LABETALOL INJVLST 5MG/ML AMP 20ML",
+"atc": "C07AG01"
 },
 {
 "zi": "16319710",
@@ -6010,34 +6510,14 @@
 "atc": "D10AF51"
 },
 {
-"zi": "16252039",
-"naam": "TREVICTA 263 INJSUSP 200MG/ML WWSP 1,315ML",
+"zi": "17276098",
+"naam": "TRIENTINE WAYMADE CAPSULE 200MG",
 "status": "",
 "preferent": [],
-"opmerking": "Product is op voorraad",
-"prk": "136204",
-"prk_naam": "PALIPERIDON INJSUSP WWSP 263MG=1,315ML (200MG/ML)",
-"atc": "N05AX13"
-},
-{
-"zi": "16252047",
-"naam": "TREVICTA 350 INJSUSP 200MG/ML WWSP 1,75ML",
-"status": "",
-"preferent": [],
-"opmerking": "Product is op voorraad",
-"prk": "132578",
-"prk_naam": "PALIPERIDON INJSUSP WWSP 350MG=1,75ML (200MG/ML)",
-"atc": "N05AX13"
-},
-{
-"zi": "16252055",
-"naam": "TREVICTA 525 INJSUSP 200MG/ML WWSP 2,625ML",
-"status": "",
-"preferent": [],
-"opmerking": "Product is op voorraad",
-"prk": "132551",
-"prk_naam": "PALIPERIDON INJSUSP WWSP 525MG=2,625ML (200MG/ML)",
-"atc": "N05AX13"
+"opmerking": "",
+"prk": "207535",
+"prk_naam": "TRIENTINE CAPSULE 200MG",
+"atc": "A16AX12"
 },
 {
 "zi": "17029929",
@@ -6060,6 +6540,16 @@
 "atc": "S01EC03"
 },
 {
+"zi": "16242157",
+"naam": "TRUSOPT CONSERVEERMIDDELVR OOGDR 20MG/ML FL 0,2ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "214558",
+"prk_naam": "DORZOLAMIDE OOGDRUPPELS 20MG/ML MINIM 0,2ML Z BENZ",
+"atc": "S01EC03"
+},
+{
 "zi": "16939123",
 "naam": "UBRETID TABLET 5MG",
 "status": "",
@@ -6077,6 +6567,16 @@
 "opmerking": "",
 "prk": "15830",
 "prk_naam": "URSODEOXYCHOLZUUR CAPSULE 250MG",
+"atc": "A05AA02"
+},
+{
+"zi": "16753801",
+"naam": "URSODEOXYCHOLZUUR GLENMARK TABLET 300MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "18384",
+"prk_naam": "URSODEOXYCHOLZUUR TABLET 300MG",
 "atc": "A05AA02"
 },
 {
@@ -6210,6 +6710,16 @@
 "atc": "G04BE09"
 },
 {
+"zi": "17132614",
+"naam": "VENLAFAXINE KRKA RETARD CAPSULE MVA  37,5MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "79197",
+"prk_naam": "VENLAFAXINE CAPSULE MGA  37,5MG",
+"atc": "N06AX16"
+},
+{
 "zi": "15416402",
 "naam": "VENLAFAXINE MYLAN RETARD CAPSULE MVA 150MG",
 "status": "",
@@ -6280,14 +6790,14 @@
 "atc": "S01XA20"
 },
 {
-"zi": "14939053",
-"naam": "VISIPAQUE INJVLST 320MGI/ML FLACON 500ML KUNSTSTOF",
+"zi": "17285828",
+"naam": "VIZILATICOM OOGDRUPPELS 0,05/5MG/ML FLACON 2,5ML",
 "status": "",
 "preferent": [],
 "opmerking": "",
-"prk": "47031",
-"prk_naam": "JODIXANOL INJVLST 320MGI/ML FL 500ML",
-"atc": "V08AB09"
+"prk": "212121",
+"prk_naam": "TIMOLOL/LATANOPR OOGDR 5MG/50UG/ML FL 2,5ML Z BENZ",
+"atc": "S01ED51"
 },
 {
 "zi": "16347234",
@@ -6300,7 +6810,7 @@
 "atc": "S01EE04"
 },
 {
-"zi": "17423600",
+"zi": "17400899",
 "naam": "VOBEXORYN INJVLST 6MG/ML PEN 3ML",
 "status": "",
 "preferent": [],
@@ -6318,26 +6828,6 @@
 "prk": "63592",
 "prk_naam": "VORICONAZOL TABLET FO  50MG",
 "atc": "J02AC03"
-},
-{
-"zi": "16271580",
-"naam": "VORICONAZOL VIATRIS TABLET FILMOMHULD 200MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "63614",
-"prk_naam": "VORICONAZOL TABLET FO 200MG",
-"atc": "J02AC03"
-},
-{
-"zi": "15988147",
-"naam": "VOTUBIA DISPERGEERBAAR TABLET 5MG",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "113441",
-"prk_naam": "EVEROLIMUS DISPERTABLET 5MG",
-"atc": "L01EG02"
 },
 {
 "zi": "14150212",
@@ -6360,6 +6850,16 @@
 "atc": "B01AF01"
 },
 {
+"zi": "15910504",
+"naam": "XIFAXAN TABLET FILMOMHULD 550MG",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "105430",
+"prk_naam": "RIFAXIMINE TABLET 550MG",
+"atc": "A07AA11"
+},
+{
 "zi": "16314514",
 "naam": "XYLOCAINE GEL 2% IN TUBE + CANULE",
 "status": "",
@@ -6380,6 +6880,16 @@
 "atc": "A16AX06"
 },
 {
+"zi": "14563533",
+"naam": "YASMIN TABLET OMHULD",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "56774",
+"prk_naam": "ETHINYLESTRADIOL/DROSPIRENON TAB 30UG/3MG",
+"atc": "G03AA12"
+},
+{
 "zi": "15702812",
 "naam": "YELLOX OOGDRUPPELS 0,9MG/ML FLACON 5ML",
 "status": "",
@@ -6397,6 +6907,16 @@
 "opmerking": "",
 "prk": "101850",
 "prk_naam": "KETOTIFEN OOGDRUPPELS 0,25MG/ML  FL 5ML BENZ",
+"atc": "S01GX08"
+},
+{
+"zi": "14858045",
+"naam": "ZADITEN UNIDOSE OOGDRUPPELS 0,25MG/ML TUBE 0,4ML",
+"status": "",
+"preferent": [],
+"opmerking": "",
+"prk": "221341",
+"prk_naam": "KETOTIFEN OOGDR0,25MG/ML MINIM  0,4ML Z BENZ",
 "atc": "S01GX08"
 },
 {
@@ -6420,16 +6940,6 @@
 "atc": "M05BA08"
 },
 {
-"zi": "15910555",
-"naam": "ZOLEDRONINEZUUR SANDOZ INFVLST 0,04MG/ML FL 100ML",
-"status": "",
-"preferent": [],
-"opmerking": "",
-"prk": "98795",
-"prk_naam": "ZOLEDRONINEZUUR INFVLST 0,04MG/ML FL 100ML",
-"atc": "M05BA08"
-},
-{
 "zi": "17030234",
 "naam": "ZOLEDRONINEZUUR SANDOZ INFVLST 0,05MG/ML FL 100ML",
 "status": "",
@@ -6444,7 +6954,7 @@
 "naam": "ZOLMITRIPTAN AUROBINDO ORODISP TABLET 2,5MG",
 "status": "",
 "preferent": [],
-"opmerking": "",
+"opmerking": "Beschikbaar",
 "prk": "55727",
 "prk_naam": "ZOLMITRIPTAN ORODISP TABLET 2,5MG",
 "atc": "N02CC03"
